@@ -161,14 +161,14 @@ extern int32_t gNumGuests;
 namespace openloco::Map
 {
     /// Prefer scoped enums over basic enums
-    enum class Types
+    enum class Type
     {
         surface = 0;
         industry = 3;
     }
 
     /// For flags use a namespace of constexpr's
-    namespace Flags
+    namespace Flag
     {
         constexpr uint8_t ghost = (1 << 0);
         constexpr uint8_t lastTile = (1 << 7);
