@@ -36,14 +36,14 @@ namespace openloco::Map
     static int32_t _nextFreeTile;
 
     /// Local function declarations
-    static map_pos rotate2DCoordinate(const map_pos& pos, const uint8_t rotation);
+    static MapPos rotate2DCoordinate(const MapPos& pos, const uint8_t rotation);
 
     /// Only local functions need documentation (javadoc style)
     /// Global functions should have their documentation in the header file.
-    static map_pos rotate2DCoordinate(map_pos pos, uint8_t rotation)
+    static MapPos rotate2DCoordinate(const MapPos& pos, const uint8_t rotation)
     {
         /// Function variables are lower camel case
-        map_pos coordinate2D;
+        MapPos coordinate2D;
 
         /// Do not place comments on the same line as code
 
@@ -81,14 +81,15 @@ namespace openloco::Map
 /**
  * Find the SurfaceElement for a given tile
  * All tiles should have a surface element
- */ @return A SurfaceElement or nullptr on failure.
+ * @return A SurfaceElement or nullptr on failure.
+ */
 SurfaceElement* Tile::surface()
 {
     /// Pointer asterisks are placed next to the variable name.
     SurfaceElement* result = nullptr;
     for (auto& tile : *this)
     {
-        result = tile.as_surface();
+        result = tile.asSurface();
         /// Always be explicit with nullptr checks
         if (result != nullptr)
         {
