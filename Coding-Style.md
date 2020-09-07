@@ -9,7 +9,7 @@ Coding style can be based on the following example source code. `///` comments a
 ## Source files
 **Example.cpp:**
 ```c++
-/// All source files should be in TitleCase
+/// All source files should be in TitleCase. All folders should match the namespace and be TitleCase
 /// Start with a description of the contents of this source file.
 /**
  * Functions related to tiles.
