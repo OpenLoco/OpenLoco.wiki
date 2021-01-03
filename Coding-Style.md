@@ -25,7 +25,7 @@ Coding style can be based on the following example source code. `///` comments a
 
 /// Use namespaces for related functions
 /// Namespaces are title case.
-namespace openloco::Map
+namespace OpenLoco::Map
 {
     /// Global (extern) variables are prefixed with 'g', followed by title case.
     /// Where possible avoid using global variables and make accessor functions.
@@ -158,7 +158,7 @@ void take(TGenerator g, TSizeType num)
 /// Global (extern) variables are prefixed with g and then title case.
 extern int32_t gNumGuests;
 
-namespace openloco::Map
+namespace OpenLoco::Map
 {
     /// Prefer scoped enums over basic enums
     enum class Type
