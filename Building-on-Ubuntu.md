@@ -67,7 +67,7 @@ Here, `-j4` means we use four threads to build object files asynchronously.
 Assuming the compilation process went successfully, just invoke:
 
 ```
-$ ./openloco`
+$ ./openloco
 ```
 
 You will be prompted to select the directory containing the original game files. Have fun!
