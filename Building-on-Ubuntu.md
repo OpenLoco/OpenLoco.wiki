@@ -51,7 +51,7 @@ $ cmake -G Ninja \
     -Dyaml-cpp_DIR=/usr/lib/i386-linux-gnu/cmake/yaml-cpp \
     -DPNG_LIBRARY=/usr/lib/i386-linux-gnu/libpng16.so \
     -DPNG_PNG_INCLUDE_DIR=/usr/include \
-    -DZLIB_LIBRARY=/usr/lib/i386-linux-gnu/libz.so"
+    -DZLIB_LIBRARY=/usr/lib/i386-linux-gnu/libz.so
 ```
 
 Next, we can invoke Ninja to build!
