@@ -11,8 +11,11 @@ Please note that, while increasing the in-game limitations is high on our wishli
 
 - Allow player to remove roads that are in use.
 - Towns can now always be renamed (As seen in OpenTTD).
+- [#122] Allow vehicles to be cloned from the vehicle window.
 - [#163] Remove terraforming limits outside of scenario editor.
 - [#523] Holding the construction window's build or remove button will keep repeating the action.
+- [#690] Automatically save the game at regular intervals.
+- [#760] Allow following a vehicle on the main viewport.
 
 ## GUI
 
@@ -26,6 +29,7 @@ Please note that, while increasing the in-game limitations is high on our wishli
 - [#275] Allow disabling the title screen music.
 - [#347] Screenshots are now saved in PNG format.
 - [#380] Make keypad enter work the same as normal enter.
+- [#762] The vehicle window now uses buttons for local/express mode.
 
 ## Technical
 
@@ -36,3 +40,4 @@ Please note that, while increasing the in-game limitations is high on our wishli
   - Linux: `~/.config/openloco`
   - macOS: `~/Library/Application Support/OpenLoco`
   - Windows: `%APPDATA%\OpenLoco`
+- [#690] Default saved game directory is now in OpenLoco user directory.
