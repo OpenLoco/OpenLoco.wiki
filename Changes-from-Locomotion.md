@@ -5,7 +5,10 @@ Please note that, while increasing the in-game limitations is high on our wishli
 ## Cheats
 
 - Vehicle breakdowns can now be disabled (As seen in OpenTTD).
+- [#125] Allow construction while paused using a new optional cheats/debugging menu.
+- [#184] Implement cheats window with financial, company, vehicle, and town cheats.
 - [#569] Option/cheat to disable AI companies entirely.
+- [#796] Allow users to toggle sandbox mode in-game using the cheats menu.
 
 ## Gameplay
 
@@ -29,7 +32,12 @@ Please note that, while increasing the in-game limitations is high on our wishli
 - [#275] Allow disabling the title screen music.
 - [#347] Screenshots are now saved in PNG format.
 - [#380] Make keypad enter work the same as normal enter.
+- [#451] Optionally show an FPS counter at the top of the screen.
 - [#762] The vehicle window now uses buttons for local/express mode.
+- [#831] Add a tile inspector, allowing inspection of tile element data (read-only).
+- [#853] Allow unlocking FPS by detaching game logic from rendering.
+- [#857] Remember last save directory in configuration variable.
+- [#923] Tween (linear interpolate) entities when frame limiter is uncapped for smoother movement.
 
 ## Technical
 
