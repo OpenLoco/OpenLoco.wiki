@@ -43,7 +43,7 @@ $ cd build
 To compile, we first need to invoke CMake. Normally, this is trivial, but on 64-bits Ubuntu, this currently involves telling it where the libraries reside. The following is correct for Ubuntu 18.04:
 
 ```
-$ cmake -G Ninja \
+$ CXXFLAGS="-m32" cmake -G Ninja \
     -DCMAKE_BUILD_TYPE=release \
     -DOPENLOCO_USE_CCACHE=OFF \
     -DSDL2_DIR=/usr/lib/i386-linux-gnu/cmake/SDL2 \
