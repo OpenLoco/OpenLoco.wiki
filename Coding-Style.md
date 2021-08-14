@@ -1,10 +1,9 @@
 **Note:** All new C and C++ files and existing ones should adopt this style.
 
 Coding style can be based on the following example source code. `///` comments are just for the purpose of this coding style page.
-
-- **Indent:** spaces
-- **Indent width:** 4ch
-- **Max line width:** 128ch (not enforced)
+* **Indent:** spaces
+* **Indent width:** 4ch
+* **Max line width:** 128ch (not enforced)
 
 ## Source files
 **Example.cpp:**
@@ -177,11 +176,9 @@ namespace OpenLoco::Map
 ```
 
 ## `clang-format` and Git hooks
-
-The `.clang-format` file in this repository reflects the code style described above. The program `clang-format` can be used to reformat code style 'issues'. This is also what the CI pipeline does when building PR's. The repository also features a Python script `scripts/run-clang-format.py` that wraps `clang-format` and provides a patch instead of modifying the files. 
+The `.clang-format` file in this repository reflects the code style described above. The program `clang-format` can be used to reformat code style 'issues'. This is also what the CI pipeline does when building PRs. The repository also features a Python script `scripts/run-clang-format.py` that wraps `clang-format` and provides a patch instead of modifying the files. 
 
 To make life a little easier, a Git hook can be installed. This hook will execute _pre-commit_ and halt the commit when issues arise and supply a patch to fix the issues. Just use the following lines in the `.git/hooks/pre-commit` file.
-
 ```bash
 #!/bin/bash
 src=`git diff-index --cached --name-only HEAD -- 'src/*.cpp' 'src/*.hpp' 'src/*.h'`
@@ -189,5 +186,4 @@ if [ ! -z "$src" ]; then
     ./scripts/run-clang-format.py $src
 fi
 ```
-
 Another way to format your code in-place is to run `git clang-format`.
