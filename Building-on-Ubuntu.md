@@ -18,6 +18,7 @@ $ sudo apt-get install --no-install-recommends -y \
     cmake \
     git \
     ninja-build \
+    libsdl2-dev:i386 \
     libsdl2-mixer-dev:i386 \
     libpng-dev:i386 \
     libyaml-cpp-dev:i386
