@@ -167,7 +167,7 @@ namespace OpenLoco::Map
         industry = 3;
     }
 
-    /// For flags use a namespace of constexpr's, they also prefixed with k.
+    /// For flags use a namespace of constexpr's, they are also prefixed with k.
     namespace Flag
     {
         constexpr uint8_t kGhost = (1 << 0);
