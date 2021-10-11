@@ -167,11 +167,11 @@ namespace OpenLoco::Map
         industry = 3;
     }
 
-    /// For flags use a namespace of constexpr's, they are also prefixed with k.
+    /// For flags use a namespace of constexpr's.
     namespace Flag
     {
-        constexpr uint8_t kGhost = (1 << 0);
-        constexpr uint8_t kLastTile = (1 << 7);
+        constexpr uint8_t ghost = (1 << 0);
+        constexpr uint8_t lastTile = (1 << 7);
     }
 }
 ```
