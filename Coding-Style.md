@@ -111,8 +111,9 @@ struct VehicleAnimation
     int32_t animationLength;
 };
 
-/// Local constants do not require underscore prefix. They are lower camel case.
-static const int32_t smokeAnimation[] =
+/// Local/Global constants should be prefixed with k using also lower camel case.
+/// Constants should be also declared using constexpr when possible.
+static constexpr int32_t kSmokeAnimation[] =
 {
     0, 0, 0, 1, 1, 1, 2, 2, 3, 2, 3, 2, 1, 0,
     3, 0, 0, 1, 1, 1, 2, 2, 3, 2, 2, 2, 1, 0
@@ -166,11 +167,11 @@ namespace OpenLoco::Map
         industry = 3;
     }
 
-    /// For flags use a namespace of constexpr's
+    /// For flags use a namespace of constexpr's, they also prefixed with k.
     namespace Flag
     {
-        constexpr uint8_t ghost = (1 << 0);
-        constexpr uint8_t lastTile = (1 << 7);
+        constexpr uint8_t kGhost = (1 << 0);
+        constexpr uint8_t kLastTile = (1 << 7);
     }
 }
 ```
