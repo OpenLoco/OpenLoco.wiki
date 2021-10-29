@@ -14,7 +14,7 @@ $ cd OpenLoco
 Now, let's fetch and extract the libraries the project depends on. We maintain bundles in the [OpenLoco/Dependencies](https://github.com/OpenLoco/Dependencies) repository.
 ```sh
 $ curl -LfO https://github.com/OpenLoco/Dependencies/releases/download/v1.3.0/openloco.dependencies.macos.1.3.0.zip
-$ unzip openloco.dependencies.macos.1.3.0.zip -qd vcpkg
+$ unzip openloco.dependencies.macos.1.3.0.zip -q -d vcpkg
 ```
 With that set up, we can create and configure our build directory.
 ```sh
