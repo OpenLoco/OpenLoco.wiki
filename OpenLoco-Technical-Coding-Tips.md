@@ -1,6 +1,7 @@
 # Error Titles
-Titles are meant to be the first line of the error message and are set by the caller. The message is meant to be set by the game command and should be your specific issue. For example, in your caller, do something like
-```
+Titles are meant to be the first line of the error message and are set by the caller. The message is meant to be set by the game command and should be your specific issue. For example, in your caller, do something like:
+
+```cpp
 // set title
 GameCommands::setErrorTitle(StringIds::cant_build_pop_5_string_id);
 
@@ -13,7 +14,7 @@ if (GameCommands::do_5(item, EntityId(*_buildTargetVehicle)) == GameCommands::FA
 
 and in the game command, do something like this (on failure of the command):
 
-```
+```cpp
 // set error message deatils
 GameCommands::setErrorText(StringIds::vehicle_is_locked);
 
