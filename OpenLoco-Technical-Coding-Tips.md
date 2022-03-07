@@ -1,4 +1,4 @@
-# Error Titles
+# Error Messages
 Titles are meant to be the first line of the error message and are set by the caller. The message is meant to be set by the game command and should be your specific issue. For example, in your caller, do something like:
 
 ```cpp
