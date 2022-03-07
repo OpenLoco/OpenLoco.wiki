@@ -15,12 +15,15 @@ if (GameCommands::do_5(item, EntityId(*_buildTargetVehicle)) == GameCommands::FA
 and in the game command, do something like this (on failure of the command):
 
 ```cpp
-// set error message deatils
+// set error message details
 GameCommands::setErrorText(StringIds::vehicle_is_locked);
 
 // return failure
 return GameCommands::FAILURE;
 ```
+
+# Game Commands
+* When updating a company, use `CompanyManager::getUpdatingCompany()`
 
 # Palettes
 [Google Sheets palette colour lookup](https://docs.google.com/spreadsheets/d/15kOLly0F-Qkt7gaf2TEXx6GFUg0PolZKMeDsmcUgYxA/edit#gid=1418230292)
