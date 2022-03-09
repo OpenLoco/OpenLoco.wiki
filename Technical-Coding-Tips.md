@@ -29,7 +29,14 @@ return GameCommands::FAILURE;
 [Google Sheets palette colour lookup](https://docs.google.com/spreadsheets/d/15kOLly0F-Qkt7gaf2TEXx6GFUg0PolZKMeDsmcUgYxA/edit#gid=1418230292)
 
 # UI
-* Border size between window and control: 3px
+## Widget states
+I don't have a perfect explanation of what 'enabled' state is really for, but:
+* enabled - whether or not the widget is enabled to render/accept input
+* disabled - disables user input to the widget and greys out its text/label
+* activated - for checkboxes, this is the true/false of the checkbox
+
+## Widget sizing/spacing
+* Border size between window and widget: 3px
 * Distance between subsequent group boxes: 5px
 * Distance to indent an item off a checkbox: 15px
-* Distance to vertically space single-line controls, eg text/buttons/labels: 14px
+* Distance to vertically space single-line widgets, eg text/buttons/labels: 14px
