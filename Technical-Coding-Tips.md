@@ -27,3 +27,9 @@ return GameCommands::FAILURE;
 
 # Palettes
 [Google Sheets palette colour lookup](https://docs.google.com/spreadsheets/d/15kOLly0F-Qkt7gaf2TEXx6GFUg0PolZKMeDsmcUgYxA/edit#gid=1418230292)
+
+# UI
+* Border size between window and control: 3px
+* Distance between subsequent group boxes: 5px
+* Distance to indent an item off a checkbox: 15px
+* Distance to vertically space single-line controls, eg text/buttons/labels: 14px
