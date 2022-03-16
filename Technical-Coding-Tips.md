@@ -42,4 +42,4 @@ I don't have a perfect explanation of what 'enabled' state is really for, but:
 * Distance to vertically space single-line widgets, eg text/buttons/labels: 14px
 
 # How to remove a `static loco_global`
-In short, you want to provide getter and setter functions for that `loco_global` so that it doesn't need to be referenced in the file you're in, the getter/setters can be used instead. Here is a refactor by Duncan that removes a `loco_global`: https://github.com/OpenLoco/OpenLoco/pull/1381/files
+In short, you want to provide getter and setter functions for that `loco_global` so that it doesn't need to be referenced in the file you're in; the getter/setters can be used instead. Here is a refactor by Duncan that removes a `loco_global`: https://github.com/OpenLoco/OpenLoco/pull/1381/files
