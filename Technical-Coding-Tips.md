@@ -35,6 +35,11 @@ I don't have a perfect explanation of what 'enabled' state is really for, but:
 * disabled - disables user input to the widget and greys out its text/label
 * activated - for checkboxes, this is the true/false of the checkbox
 
+Examples:
+Activated `buttonWithImage`:
+![image](https://user-images.githubusercontent.com/7483209/160218149-f34ba5a4-775d-475b-abff-c9e57914e4e8.png)
+
+
 ## Widget sizing/spacing
 * Border size between window and widget: 3px
 * Distance between subsequent group boxes: 5px
