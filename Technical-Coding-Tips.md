@@ -58,3 +58,6 @@ Where should setter/getter go?
 # GameState
 There are two GameState structs, one in GameState.h and one in S5.h, what is the reason for this?
 - S5.h is the 'original' game state struct and will not change as it represents the original and thus will stay tied with the S5 format. The one in GameState.h is allowed to change as required when we add more options after new save format is introduced.
+
+# Tooltips
+All string_ids that are for tooltips should have the `"{SMALLFONT}{COLOUR BLACK}your_tooltip_here"` formatting in `en_GB.yml`.
