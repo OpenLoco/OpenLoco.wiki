@@ -4,3 +4,4 @@ Sources
 - https://www.tt-wiki.net/wiki/Releases
 - https://www.tt-forums.net/viewtopic.php?t=19614
 - https://www.locomotiondepot.net/amitrains/ (see sidebar underneath AMI Trains header)
+- https://drive.google.com/drive/folders/16MV6ikk-dTDDD_bREjZncsFwlbB2fAbu (contains more than just custom objects)
