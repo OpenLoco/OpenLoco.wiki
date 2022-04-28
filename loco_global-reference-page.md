@@ -1,4 +1,4 @@
-`loco_global` is a memory addressing tool for referring to memory locations in the original game. Eventually all of these will be removed. This is a documentation of them in terms of frequency. Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list.
+`loco_global` is a memory addressing technique in OpenLoco for referring to memory locations by their original location in the binary file. Eventually all of these will be removed. This is a documentation of them in terms of frequency. Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list.
 
 ```
 COUNT    | LINE
