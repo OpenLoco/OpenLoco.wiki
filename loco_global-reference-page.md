@@ -2,6 +2,7 @@
 * Eventually all of these will be removed.
 * This is a documentation of them in terms of frequency.
 * Lines containing a `loco_global` were found with the following regex: `^.*loco_global<([\w\d:\(\)\+ \*\[\]_]+), (0x[a-F0-9]{6,9})>.*` and replaced with `$2`, and then manually cleaned up (make all uppercase, make hex address only chars long, etc)
+* To find the `loco_global` in the code, search the code for the memory address listed in the table below.
 * Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list. Once that `loco_global` has been entirely removed, then update and remove it from this list.
 
 ```
