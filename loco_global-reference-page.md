@@ -1,18 +1,23 @@
-`loco_global` is a memory addressing technique in OpenLoco for referring to memory locations by their original location in the binary file. Eventually all of these will be removed. This is a documentation of them in terms of frequency. Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list.
+* `loco_global` is a memory addressing technique in OpenLoco for referring to memory locations by their original location in the binary file.
+* Eventually all of these will be removed.
+* This is a documentation of them in terms of frequency.
+* Lines containing a `loco_global` were found with the following regex: `^.*loco_global<([\w\d:\(\)\+ \*\[\]_]+), (0x[a-F0-9]{6,9})>.*` and replaced with `$2`, and then manually cleaned up (make all uppercase, make hex address only chars long, etc)
+* Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list.
 
 ```
 COUNT    | LINE
--------------------------------
+-----------------------------------------------------
       13 | 0x0113600C
+       9 | 0x0112C876
        8 | 0x00523392
+       8 | 0x0112C826
        7 | 0x00503C6C
        7 | 0x00523390
        6 | 0x00523376
-       6 | 0x0112C826
        6 | 0x0112CC04
        5 | 0x009C68EB
        5 | 0x01135F52
-       4 | 0x0050A006
+       4 | 0x0050B745
        4 | 0x0050B884
        4 | 0x00523394
        4 | 0x0052622E
@@ -23,7 +28,7 @@ COUNT    | LINE
        3 | 0x00503CAC
        3 | 0x00508F09
        3 | 0x0050A002
-       3 | 0x0050B745
+       3 | 0x0050A006
        3 | 0x00523338
        3 | 0x0052333C
        3 | 0x0052338C
@@ -86,7 +91,6 @@ COUNT    | LINE
        2 | 0x00F24948
        2 | 0x00F252A4
        2 | 0x0112A17E
-       2 | 0x0112C876
        2 | 0x01135C60
        2 | 0x01136118
        2 | 0x01136120
@@ -114,20 +118,13 @@ COUNT    | LINE
        2 | 0x0113E730
        2 | 0x0113ED20
        2 | 0x01140740
-       1 | 0x00050B74
-       1 | 0x00112C18
-       1 | 0x00112C78
-       1 | 0x001135F8
-       1 | 0x0011364A
-       1 | 0x00113DB2
-       1 | 0x004B5A1A
        1 | 0x004F7358
        1 | 0x004F865C
        1 | 0x004F86B4
        1 | 0x004F87BC
        1 | 0x004F8A7C
        1 | 0x004F9442
-       1 | 0x004f9ec8
+       1 | 0x004F9EC8
        1 | 0x004FDC5C
        1 | 0x004FE384
        1 | 0x005001B4
@@ -146,6 +143,7 @@ COUNT    | LINE
        1 | 0x0050B860
        1 | 0x0050BF68
        1 | 0x0050C1A6
+       1 | 0x0050D144
        1 | 0x0050D158
        1 | 0x0050D161
        1 | 0x0050D1EC
@@ -201,6 +199,8 @@ COUNT    | LINE
        1 | 0x00525CE0
        1 | 0x00525E18
        1 | 0x00525F6E
+       1 | 0x00525F72
+       1 | 0x00525FA2
        1 | 0x00525FB8
        1 | 0x00525FC0
        1 | 0x00525FC6
@@ -214,6 +214,7 @@ COUNT    | LINE
        1 | 0x0052624E
        1 | 0x00526254
        1 | 0x00526258
+       1 | 0x00526284
        1 | 0x00526288
        1 | 0x0052628C
        1 | 0x0052628E
@@ -282,6 +283,7 @@ COUNT    | LINE
        1 | 0x0112A110
        1 | 0x0112A168
        1 | 0x0112A17F
+       1 | 0x0112C181
        1 | 0x0112C185
        1 | 0x0112C1C5
        1 | 0x0112C211
@@ -295,6 +297,7 @@ COUNT    | LINE
        1 | 0x0112C68C
        1 | 0x0112C690
        1 | 0x0112C710
+       1 | 0x0112C786
        1 | 0x0112C7D2
        1 | 0x0112C7F2
        1 | 0x0112C810
@@ -320,6 +323,7 @@ COUNT    | LINE
        1 | 0x01135F74
        1 | 0x01135F78
        1 | 0x01135F86
+       1 | 0x01135F88
        1 | 0x01135FA6
        1 | 0x01135FAE
        1 | 0x01135FB4
@@ -429,6 +433,7 @@ COUNT    | LINE
        1 | 0x0113D754
        1 | 0x0113D8A0
        1 | 0x0113D9E0
+       1 | 0x0113DB20
        1 | 0x0113DC64
        1 | 0x0113DC7A
        1 | 0x0113DC7C
@@ -457,7 +462,7 @@ COUNT    | LINE
        1 | 0x0113DD9A
        1 | 0x0113E21C
        1 | 0x0113E300
--------------------------------
-     643 | TOTAL LINES
-     454 | DISTINCT LINES
+-----------------------------------------------------
+     653 | TOTAL LINES
+     455 | DISTINCT LINES
 ```
