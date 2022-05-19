@@ -6,6 +6,7 @@
 * Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list. Once that `loco_global` has been entirely removed, then update and remove it from this list.
 
 ```
+Total count: 556
       addr - frequency
 --------------------------------------------
 0x0112C826 - 14
