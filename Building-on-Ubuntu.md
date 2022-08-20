@@ -18,10 +18,10 @@ $ sudo apt-get install --no-install-recommends -y \
     cmake \
     git \
     ninja-build \
+    libopenal-dev:i386 \
     libsdl2-dev:i386 \
     libsdl2-mixer-dev:i386 \
-    libpng-dev:i386 \
-    libyaml-cpp-dev:i386
+    libpng-dev:i386
 ```
 
 ## Setting up the OpenLoco repository
