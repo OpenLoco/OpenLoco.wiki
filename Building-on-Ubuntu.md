@@ -20,14 +20,13 @@ $ sudo apt-get install --no-install-recommends -y \
     ninja-build \
     libopenal-dev:i386 \
     libsdl2-dev:i386 \
-    libsdl2-mixer-dev:i386 \
     libpng-dev:i386
 ```
 
 ## Setting up the OpenLoco repository
 In the desired directory, run:
 ```sh
-$ git clone https://github.com/OpenLoco/OpenLoco.git
+$ git clone --recursive https://github.com/OpenLoco/OpenLoco.git
 $ mkdir -p build OpenLoco/build
 $ cd OpenLoco/build
 ```
@@ -40,8 +39,6 @@ $ CXXFLAGS="-m32" cmake -G Ninja \
     -DCMAKE_BUILD_TYPE=release \
     -DOPENLOCO_USE_CCACHE=OFF \
     -DSDL2_DIR=/usr/lib/i386-linux-gnu/cmake/SDL2 \
-    -DSDL2_MIXER_PATH=/usr/lib/i386-linux-gnu \
-    -Dyaml-cpp_DIR=/usr/lib/i386-linux-gnu/cmake/yaml-cpp \
     -DPNG_LIBRARY=/usr/lib/i386-linux-gnu/libpng16.so \
     -DPNG_PNG_INCLUDE_DIR=/usr/include \
     -DZLIB_LIBRARY=/usr/lib/i386-linux-gnu/libz.so \
@@ -54,7 +51,11 @@ $ ninja -j$(getconf _NPROCESSORS_ONLN)
 Here, `-j$(getconf _NPROCESSORS_ONLN)` means we use the number of CPU threads to build object files asynchronously.
 
 ## Running the game
-Assuming the compilation process went successfully, just invoke:
+Assuming the compilation process went successfully, all we need to do now is link the OpenLoco `data` directory:
+```sh
+$ ln -s ../data
+```
+Now, just run the game:
 ```sh
 $ ./openloco
 ```
