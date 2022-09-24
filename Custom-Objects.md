@@ -1,3 +1,6 @@
+Info
+- Locomotion DAT files are small-endian
+
 Sources
 - https://www.walter1940.de/downloads/
 - https://cache.locomotiondepot.net/objects.php
