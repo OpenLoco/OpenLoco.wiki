@@ -5,6 +5,9 @@
 * To find the `loco_global` in the code, search the code for the memory address listed in the table below.
 * Anyone wishing to create a PR to remove a `loco_global` is asked to start with the most-frequently-reused `loco_global` and work their way down the list. Once that `loco_global` has been entirely removed, then update and remove it from this list.
 
+Known Offsets
+* The `GameState` struct starts at `0x00525E18`, has a length of `0x004A0644` (or 4,851,268 bytes) and ends at `0x009C645C`.
+
 ```
 Total count: 556
       addr - frequency
