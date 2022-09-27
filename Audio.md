@@ -24,3 +24,6 @@
   * has a subclass VehicleChannel that does extra work so any channel changes need to accomodate this
 * `sfx` has unlimited channels, but doesn't have an enum value in Audio::channelId (it may be intended to be the `unk` value???)
   * add a virtual channel for these as well
+
+## Keeping track of which sounds are playing
+Is is useful in some scenarios to know the soundIds of the currently playing sounds, so we should add a mechanism to allow this.
