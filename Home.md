@@ -7,6 +7,7 @@ Welcome to the OpenLoco wiki!
 
 ## Contributing
 * [[Coding style]]
+* [[Changelog.md]]
 
 ## Building the game
 * [Building the game on Windows](https://github.com/OpenLoco/OpenLoco#42-compiling-and-running)
