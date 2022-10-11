@@ -6,12 +6,12 @@ Welcome to the OpenLoco wiki!
 * [Running OpenLoco on macOS](Running-OpenLoco-on-macOS)
 
 ## Technical Information
-* [Objects](Game-Objects-(objs-dats))
 * [Audio](audio)
 * [Coding Style](coding-style)
 * [Coordinate Systems](coordinate-systems)
 * [loco_global reference page](loco_global-reference-page)
 * [Logic Checking](logic-checking)
+* [Objects](Game-Objects-(objs-dats))
 * [Optimisation](optimisation)
 * [Technical Coding Tips](technical-coding-tips)
 
