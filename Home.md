@@ -4,6 +4,7 @@ Welcome to the OpenLoco wiki!
 * [Changes from the original Locomotion game](Changes-from-Locomotion)
 * [OpenLoco Discord](https://discord.gg/vEuNRHD)
 * [Running OpenLoco on macOS](https://github.com/OpenLoco/OpenLoco/wiki/Running-OpenLoco-on-macOS)
+* [Objects](https://github.com/OpenLoco/OpenLoco/wiki/Game-Objects-(objs-dats))
 
 ## Contributing
 * [[Coding style]]
