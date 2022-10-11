@@ -1,10 +1,19 @@
 Welcome to the OpenLoco wiki!
 
-## Information
+## General Information
 * [Changes from the original Locomotion game](Changes-from-Locomotion)
 * [OpenLoco Discord](https://discord.gg/vEuNRHD)
-* [Running OpenLoco on macOS](https://github.com/OpenLoco/OpenLoco/wiki/Running-OpenLoco-on-macOS)
-* [Objects](https://github.com/OpenLoco/OpenLoco/wiki/Game-Objects-(objs-dats))
+* [Running OpenLoco on macOS](Running-OpenLoco-on-macOS)
+
+## Technical Information
+* [Objects](Game-Objects-(objs-dats))
+* [Audio](audio)
+* [Coding Style](coding-style)
+* [Coordinate Systems](coordinate-systems)
+* [loco_global reference page](loco_global-reference-page)
+* [Logic Checking](logic-checking)
+* [Optimisation](optimisation)
+* [Technical Coding Tips](technical-coding-tips)
 
 ## Contributing
 * [[Coding style]]
