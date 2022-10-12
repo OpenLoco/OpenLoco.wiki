@@ -7,6 +7,7 @@ Technical Info
 - https://www.tt-wiki.net/wiki/Variable:List
 
 Tools
+- https://www.locomotiondepot.net/amitrains/tools
 - LocoTool
   - https://www.tt-forums.net/viewtopic.php?t=38073
   - https://www.walter1940.de/tutorial/xml-modding/english/
