@@ -1,5 +1,5 @@
 ## Technical Info
-- Locomotion DAT files are small-endian
+- Locomotion DAT files are little-endian
 - https://www.walter1940.de/links/locomotion/
 - https://freerct.github.io/RCTTechDepot-Archive/index.html
 - https://www.tt-wiki.net/wiki/ObjectFiles:Original
