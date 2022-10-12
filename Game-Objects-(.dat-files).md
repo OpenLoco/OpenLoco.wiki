@@ -9,8 +9,15 @@
 ## Tools
 - https://www.locomotiondepot.net/amitrains/tools
 - LocoTool
-  - https://www.tt-forums.net/viewtopic.php?t=38073
-  - https://www.walter1940.de/tutorial/xml-modding/english/
+  - source
+    - http://www.ttdpatch.net/loco/
+  - tutorials
+    - https://www.tt-forums.net/viewtopic.php?t=38073
+    - https://www.walter1940.de/tutorial/xml-modding/english/
+  - misc related
+    - https://github.com/jawsper/locotool
+    - https://www.owenrudge.net/download/download?t=10&id=202
+    - https://www.wisim-welt.de/filebase/index.php?filebase/40-modding/
 
 ## Sources
 - https://www.walter1940.de/downloads/
