@@ -11,7 +11,7 @@ Welcome to the OpenLoco wiki!
 * [Coordinate Systems](coordinate-systems)
 * [loco_global reference page](loco_global-reference-page)
 * [Logic Checking](logic-checking)
-* [Objects](Game-Objects-(objs-dats))
+* [Objects](Game-Objects-(.dat-files))
 * [Optimisation](optimisation)
 * [Technical Coding Tips](technical-coding-tips)
 
