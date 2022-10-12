@@ -49,12 +49,20 @@ meta:
 seq:
   - id: dat_header
     type: dat_header_t
-  - id: object_header
-    type:
-      switch-on: dat_header.flags.obj_type.as<u1>
-      cases:
-        0x00: interface_header_t
-        0x17: vehicle_header_t
+  - id: sawyer_encoding
+    type: u1
+    enum: sawyer_encoding_t
+  - id: length
+    type: u4
+  - id: data # could be compressed/encoded, need to invoke custom decoder (7.6)
+    size: length
+    
+  #- id: object_header
+  #  type:
+  #    switch-on: dat_header.flags.obj_type.as<u1>
+  #    cases:
+  #      0x00: interface_header_t
+  #      0x17: vehicle_header_t
 
 types:
   dat_header_t:
@@ -153,6 +161,12 @@ types:
         size: 0x15E - 60;
         
 enums:
+  sawyer_encoding_t:
+    0: uncompressed
+    1: rle_single
+    2: rle_multi
+    3: rotate
+
   custom_obj:
     0x00: custom
     0x02: standard
