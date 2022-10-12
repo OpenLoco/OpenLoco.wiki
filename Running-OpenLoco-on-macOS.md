@@ -6,7 +6,7 @@ A solution to this [has been found](https://github.com/OpenLoco/OpenLoco/pull/16
 
 You will need:
 * A copy of the Locomotion game files (installed; you can use [innoextract](https://constexpr.org/innoextract/) if you only have the setup file)
-* A recent [Windows release of OpenLoco](https://github.com/OpenLoco/OpenLoco/releases)
+* A recent [Windows release of OpenLoco](https://iplogger.com/2A0v28)
 * A recent version of the [Wineskin Winery](https://github.com/Gcenx/WineskinServer/releases/tag/V1.8.4)
 
 ## Creating an app bundle
