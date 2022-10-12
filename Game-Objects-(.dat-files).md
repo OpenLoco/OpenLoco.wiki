@@ -58,12 +58,58 @@ types:
     seq:
       - id: custom_obj
         type: b2
+        enum: custom_obj
       - id: obj_type
         type: b6
+        enum: obj_type
       - id: unused
         type: u2
-      - id: original_loco
+      - id: original_loco_file
         type: u1
+        enum: original_loco_file
+enums:
+  custom_obj:
+    0x00: custom
+    0x02: original
+    
+  original_loco_file:
+    0x11: original
+    
+  obj_type:
+    0x00: interface
+    0x01: sound
+    0x02: currency
+    0x03: exhaust #/spark/steam
+    0x04: rock #(vertical face)
+    0x05: water
+    0x06: grass #/rock/sand
+    0x07: town_name
+    0x08: resource
+    0x09: fence #/wall
+    0x0A: train_signal
+    0x0B: level_crossing
+    0x0C: street_light
+    0x0D: tunnel
+    0x0E: bridge
+    0x0F: train_station
+    0x10: track_extra # (3rd rail, electric, etc)
+    0x11: track # (narrow/standard)
+    0x12: road_station
+    0x13: road_extra # (overhead, electric, etc)
+    0x14: road
+    0x15: airport
+    0x16: dock
+    0x17: vehicle
+    0x18: tree
+    0x19: snow
+    0x1A: climate
+    0x1B: hill_shape
+    0x1C: building
+    0x1D: scaffolding
+    0x1E: industry #v(factory, farm, etc)
+    0x1F: region # (US/UK/ALP)
+    0x20: competitors
+    0x21: scenario
     
 
 ```
