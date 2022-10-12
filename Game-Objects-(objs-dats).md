@@ -24,3 +24,10 @@ Aggregators
 - http://seelenquell.125mb.com/
 - https://www.loco-dat-directory.site/
 - http://datcrawler.panzerairlines.nl/ (seems to be non-functioning)
+
+Binary Visualisation/Investigation Tools
+- https://hexinator.com/
+- https://codisec.com/veles/
+- https://kaitai.io/
+- https://hexed.it/
+- http://binvis.io/#/
