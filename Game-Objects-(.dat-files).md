@@ -31,3 +31,39 @@
 - https://kaitai.io/
 - https://hexed.it/
 - http://binvis.io/#/
+
+## Kaitai Struct (WIP)
+```
+meta:
+  id: loco_dat
+  file-extension: dat
+  endian: le
+
+seq:
+  - id: dat_header
+    type: dat_header
+
+types:
+  dat_header:
+    seq:
+      - id: flags
+        type: dat_header_flags
+      - id: filename
+        type: str
+        size: 8
+        encoding: ASCII
+      - id: checksum
+        type: u4
+  dat_header_flags:
+    seq:
+      - id: custom_obj
+        type: b2
+      - id: obj_type
+        type: b6
+      - id: unused
+        type: u2
+      - id: original_loco
+        type: u1
+    
+
+```
