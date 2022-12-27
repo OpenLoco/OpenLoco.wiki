@@ -22,8 +22,6 @@ Issue(s)                                                | Description
 [#523](https://github.com/OpenLoco/OpenLoco/issues/523) | Holding the construction window's build or remove button will keep repeating the action.
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
-[#784](https://github.com/OpenLoco/OpenLoco/issues/784) | Optional keyboard shortcuts for construction window.
-[#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
 [#1170](https://github.com/OpenLoco/OpenLoco/issues/1170) | Add option to disable train reversing at signals.
 
 ## GUI
@@ -38,7 +36,6 @@ Issue(s)                                                | Description
 [#279](https://github.com/OpenLoco/OpenLoco/issues/279) | Use OpenLoco logo for window icon. (Logo created by [Zcooger](https://github.com/Zcooger))
 [#275](https://github.com/OpenLoco/OpenLoco/issues/275) | Allow disabling the title screen music.
 [#347](https://github.com/OpenLoco/OpenLoco/issues/347) | Screenshots are now saved in PNG format.
-[#380](https://github.com/OpenLoco/OpenLoco/issues/380) | Make keypad enter work the same as normal enter.
 [#451](https://github.com/OpenLoco/OpenLoco/issues/451) | Optionally show an FPS counter at the top of the screen.
 [#762](https://github.com/OpenLoco/OpenLoco/issues/762) | The vehicle window now uses buttons for local/express mode.
 [#831](https://github.com/OpenLoco/OpenLoco/issues/831) | Add a tile inspector, allowing inspection of tile element data (read-only).
@@ -46,6 +43,11 @@ Issue(s)                                                | Description
 [#856](https://github.com/OpenLoco/OpenLoco/issues/856) | Allow filtering the vehicle list by station or cargo type.
 [#857](https://github.com/OpenLoco/OpenLoco/issues/857) | Remember last save directory in configuration variable.
 [#923](https://github.com/OpenLoco/OpenLoco/issues/923) | Tween (linear interpolate) entities when frame limiter is uncapped for smoother movement.
+
+## Shortcuts
+[#380](https://github.com/OpenLoco/OpenLoco/issues/380) | Make keypad enter work the same as normal enter.
+[#784](https://github.com/OpenLoco/OpenLoco/issues/784) | Optional keyboard shortcuts for construction window.
+[#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
 
 ## Technical
 Issue(s)                                                | Description
