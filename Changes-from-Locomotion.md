@@ -10,6 +10,11 @@ Issue(s)                                                | Description
 [#184](https://github.com/OpenLoco/OpenLoco/issues/184) | Implement cheats window with financial, company, vehicle, and town cheats.
 [#569](https://github.com/OpenLoco/OpenLoco/issues/569) | Option/cheat to disable AI companies entirely.
 [#796](https://github.com/OpenLoco/OpenLoco/issues/796) | Allow users to toggle sandbox mode in-game using the cheats menu.
+[#938](https://github.com/OpenLoco/OpenLoco/issues/938) | Allow modifying object selection in-game (cheat menu).
+[#1278](https://github.com/OpenLoco/OpenLoco/issues/1278) | Added a cheat to change the in-game date.
+[#1316](https://github.com/OpenLoco/OpenLoco/issues/1316) | Added a cheat to allow building locked vehicles.
+[#1354](https://github.com/OpenLoco/OpenLoco/issues/1354) | Added a cheat to display locked vehicles.
+[#1664](https://github.com/OpenLoco/OpenLoco/issues/1664) | Allow modifying scenario options in-game (cheat menu).
 
 ## Gameplay
 Issue(s)                                                | Description
@@ -23,6 +28,10 @@ Issue(s)                                                | Description
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
 [#1170](https://github.com/OpenLoco/OpenLoco/issues/1170) | Add option to disable train reversing at signals.
+[#1284](https://github.com/OpenLoco/OpenLoco/issues/1284) | Added automatic loan repayment option in company finances window.
+[#1435](https://github.com/OpenLoco/OpenLoco/issues/1435) | Separate landscape height tool from landscape paint tool.
+[#1666](https://github.com/OpenLoco/OpenLoco/issues/1666) | Allow saving giant (full map) screenshots.
+[#1736](https://github.com/OpenLoco/OpenLoco/issues/1736) | Allow disabling town renewal/expansion/growth (options menu).
 
 ## GUI
 Issue(s)                                                | Description
@@ -43,11 +52,25 @@ Issue(s)                                                | Description
 [#856](https://github.com/OpenLoco/OpenLoco/issues/856) | Allow filtering the vehicle list by station or cargo type.
 [#857](https://github.com/OpenLoco/OpenLoco/issues/857) | Remember last save directory in configuration variable.
 [#923](https://github.com/OpenLoco/OpenLoco/issues/923) | Tween (linear interpolate) entities when frame limiter is uncapped for smoother movement.
+[#1271](https://github.com/OpenLoco/OpenLoco/issues/1271) | Vehicles display their total capacity in the cargo window.
+[#1273](https://github.com/OpenLoco/OpenLoco/issues/1273) | Added option to toggle visibility of cash pop-ups.
+[#1291](https://github.com/OpenLoco/OpenLoco/issues/1291) | Modified the time panel date format to display day.
+[#1350](https://github.com/OpenLoco/OpenLoco/issues/1350) | Show vehicle obsolete date in build vehicle window.
+[#1433](https://github.com/OpenLoco/OpenLoco/issues/1433) | For tracked vehicles, show the length in the vehicle details window and object selection.
+[#1457](https://github.com/OpenLoco/OpenLoco/issues/1457) | Added option to invert right-mouse panning the game view.
+[#1543](https://github.com/OpenLoco/OpenLoco/issues/1543) | For multi-car vehicles, show the car count in vehicle details window.
+[#1608](https://github.com/OpenLoco/OpenLoco/issues/1608) | Added character limit label in text input windows.
+[#1623](https://github.com/OpenLoco/OpenLoco/issues/1623) | Title screen music volume is now bound to the music volume setting.
+[#1696](https://github.com/OpenLoco/OpenLoco/issues/1696) | Display filename in object selection window.
 
 ## Shortcuts
+Issue(s)                                                | Description
+--------                                                | -----------
 [#380](https://github.com/OpenLoco/OpenLoco/issues/380) | Make keypad enter work the same as normal enter.
 [#784](https://github.com/OpenLoco/OpenLoco/issues/784) | Optional keyboard shortcuts for construction window.
 [#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
+[#1310](https://github.com/OpenLoco/OpenLoco/issues/1310) | Added keyboard shortcuts for changing the game simulation speed.
+[#1484](https://github.com/OpenLoco/OpenLoco/issues/1484) | Hold shift when placing a vehicle to start it immediately.
 
 ## Technical
 Issue(s)                                                | Description
