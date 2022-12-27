@@ -18,9 +18,13 @@ Issue(s)                                                | Description
 |                                                       | Towns can now always be renamed (As seen in OpenTTD).
 [#122](https://github.com/OpenLoco/OpenLoco/issues/122) | Allow vehicles to be cloned from the vehicle window.
 [#163](https://github.com/OpenLoco/OpenLoco/issues/163) | Remove terraforming limits outside of scenario editor.
+[#366](https://github.com/OpenLoco/OpenLoco/issues/366) | Fix people and mail cargo incorrectly delivered to far away stations (Original Bug).
 [#523](https://github.com/OpenLoco/OpenLoco/issues/523) | Holding the construction window's build or remove button will keep repeating the action.
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
+[#784](https://github.com/OpenLoco/OpenLoco/issues/784) | Optional keyboard shortcuts for construction window.
+[#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
+[#1170](https://github.com/OpenLoco/OpenLoco/issues/1170) | Add option to disable train reversing at signals.
 
 ## GUI
 Issue(s)                                                | Description
@@ -39,6 +43,7 @@ Issue(s)                                                | Description
 [#762](https://github.com/OpenLoco/OpenLoco/issues/762) | The vehicle window now uses buttons for local/express mode.
 [#831](https://github.com/OpenLoco/OpenLoco/issues/831) | Add a tile inspector, allowing inspection of tile element data (read-only).
 [#853](https://github.com/OpenLoco/OpenLoco/issues/853) | Allow unlocking FPS by detaching game logic from rendering.
+[#856](https://github.com/OpenLoco/OpenLoco/issues/856) | Allow filtering the vehicle list by station or cargo type.
 [#857](https://github.com/OpenLoco/OpenLoco/issues/857) | Remember last save directory in configuration variable.
 [#923](https://github.com/OpenLoco/OpenLoco/issues/923) | Tween (linear interpolate) entities when frame limiter is uncapped for smoother movement.
 
@@ -48,4 +53,5 @@ Issue(s)                                                | Description
 [#12](https://github.com/OpenLoco/OpenLoco/issues/12), [#14](https://github.com/OpenLoco/OpenLoco/issues/14), [#50](https://github.com/OpenLoco/OpenLoco/issues/50) | Support for Linux and macOS.
 [#20](https://github.com/OpenLoco/OpenLoco/issues/20)   | Support graphics data files from Stream distribution.
 [#79](https://github.com/OpenLoco/OpenLoco/issues/79)   | Disable file existence and size checks.<br>Store `game.cfg`, `plugin.dat` and `scores.dat` in: <br>Linux: `~/.config/openloco`<br>macOS: `~/Library/Application Support/OpenLoco`<br>Windows: `%APPDATA%\OpenLoco`
-[#690](https://github.com/OpenLoco/OpenLoco/issues/690) |  Default saved game directory is now in OpenLoco user directory.
+[#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Default saved game directory is now in OpenLoco user directory.
+[#1600](https://github.com/OpenLoco/OpenLoco/issues/1600) | Allow running OpenLoco through Wine on Apple Silicon Macs
