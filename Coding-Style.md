@@ -167,12 +167,14 @@ namespace OpenLoco::Map
         industry = 3;
     }
 
-    /// For flags use a namespace of constexpr's.
-    namespace Flag
+    /// For flags use an enum class and the enum flags helper macro.
+    enum class Flag : uint8_t
     {
-        constexpr uint8_t ghost = (1 << 0);
-        constexpr uint8_t lastTile = (1 << 7);
+        none,
+        ghost = (1 << 0),
+        lastTile = (1 << 7),
     }
+    OPENLOCO_ENABLE_ENUM_OPERATORS(Flag);
 }
 ```
 
