@@ -20,7 +20,8 @@ $ sudo apt-get install --no-install-recommends -y \
     ninja-build \
     libopenal-dev:i386 \
     libsdl2-dev:i386 \
-    libpng-dev:i386
+    libpng-dev:i386 \
+    libgtest-dev:i386
 ```
 
 ## Setting up the OpenLoco repository
@@ -57,6 +58,6 @@ $ ln -s ../data
 ```
 Now, just run the game:
 ```sh
-$ ./openloco
+$ ./OpenLoco
 ```
 You will be prompted to select the directory containing the original game files. Have fun!
