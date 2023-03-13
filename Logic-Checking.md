@@ -2,6 +2,8 @@ As Locomotion and OpenLoco are deterministic simulations you can check that a PR
 
 You will need an appropriately busy save file to compare to maximise that all the logic you are modifying is used. Ask Aaron or Duncans_pumpkin on discord for one if you do not have one.
 
+Make sure you have default config settings when comparing. Autosave frequency can effect results so keep it at default (1 month).
+
 1. Checkout `master` and build.
 2. Run a 1000 tick simulation on the build with the following command `simulate <Path to busy save file> 1000 -o <Path to simulate result output>`. Suggest calling the resultant output `1000Tick_master.sv5`.
 3. Uncompress the resultant file to make comparisons easier with the following command `uncompress <Path to simulate result output>`.
