@@ -32,6 +32,8 @@ Issue(s)                                                | Description
 [#1435](https://github.com/OpenLoco/OpenLoco/issues/1435) | Separate landscape height tool from landscape paint tool.
 [#1666](https://github.com/OpenLoco/OpenLoco/issues/1666) | Allow saving giant (full map) screenshots.
 [#1736](https://github.com/OpenLoco/OpenLoco/issues/1736) | Allow disabling town renewal/expansion/growth (options menu).
+[#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Add cheat to instantly win any scenario/challenge.
+[#1973](https://github.com/OpenLoco/OpenLoco/issues/1973) | Allow reversing a vehicle's route order table.
 
 ## GUI
 Issue(s)                                                | Description
@@ -41,7 +43,7 @@ Issue(s)                                                | Description
 [#178](https://github.com/OpenLoco/OpenLoco/issues/178) | Allow zooming to cursor position instead of viewport centre.
 [#192](https://github.com/OpenLoco/OpenLoco/issues/192) | The option window now includes OpenLoco-specific settings.
 [#203](https://github.com/OpenLoco/OpenLoco/issues/203) | Support multiple languages by loading text strings from YAML files.
-[#237](https://github.com/OpenLoco/OpenLoco/issues/237) | Allow nearest neighbour scaling the game on integer intervals.
+[#237](https://github.com/OpenLoco/OpenLoco/issues/237) | Allow nearest neighbour scaling the game at integer and fractional intervals.
 [#279](https://github.com/OpenLoco/OpenLoco/issues/279) | Use OpenLoco logo for window icon. (Logo created by [Zcooger](https://github.com/Zcooger))
 [#275](https://github.com/OpenLoco/OpenLoco/issues/275) | Allow disabling the title screen music.
 [#347](https://github.com/OpenLoco/OpenLoco/issues/347) | Screenshots are now saved in PNG format.
@@ -62,6 +64,9 @@ Issue(s)                                                | Description
 [#1608](https://github.com/OpenLoco/OpenLoco/issues/1608) | Added character limit label in text input windows.
 [#1623](https://github.com/OpenLoco/OpenLoco/issues/1623) | Title screen music volume is now bound to the music volume setting.
 [#1696](https://github.com/OpenLoco/OpenLoco/issues/1696) | Display filename in object selection window.
+[#1837](https://github.com/OpenLoco/OpenLoco/issues/1837) | Add search/filter functionality to object selection window.
+[#1934](https://github.com/OpenLoco/OpenLoco/issues/1934) | Present a list of objects that failed to load, instead of just the last one.
+[#1963](https://github.com/OpenLoco/OpenLoco/issues/1963) | Make news sound effects optional through message settings window.
 
 ## Shortcuts
 Issue(s)                                                | Description
