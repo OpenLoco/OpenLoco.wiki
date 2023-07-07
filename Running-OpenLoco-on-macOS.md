@@ -18,7 +18,7 @@ Now, click 'Create New Blank Wrapper'. We suggest naming it `OpenLoco`. This wil
 
 Next, open the Wineskin wrapper settings. You can do this by right clicking `OpenLoco.app` -> "Browse Contents" -> open Wineskin.app.
 
-Here, click the Settings tab. Browse for the OpenLoco executable on your system. Save settings and close the wrapper settings window.
+In the welcome window, click the 'Advanced'. There, choose the Configuration tab. Browse for the OpenLoco executable on your system. Save settings and close the wrapper settings window.
 
 ## Running OpenLoco
 
