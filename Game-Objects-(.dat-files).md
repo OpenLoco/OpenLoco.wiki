@@ -26,8 +26,10 @@
 - https://www.tt-forums.net/viewtopic.php?t=19614
 - https://www.locomotiondepot.net/amitrains/ (see sidebar underneath AMI Trains header)
 - https://drive.google.com/drive/folders/16MV6ikk-dTDDD_bREjZncsFwlbB2fAbu (contains more than just custom objects)
+0 https://www.wisim-welt.de/filebase/filebase/55-chris-sawyer-s-locomotion/
 
-## Aggregators
+## Indexes/Aggregators
+- https://www.loco-dat-directory.site/
 - http://seelenquell.125mb.com/
 - https://www.loco-dat-directory.site/
 - http://datcrawler.panzerairlines.nl/ (seems to be non-functioning)
