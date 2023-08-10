@@ -5,6 +5,7 @@
 - https://www.tt-wiki.net/wiki/ObjectFiles:Original
 - https://www.tt-wiki.net/wiki/Loco:Main_Page
 - https://www.tt-wiki.net/wiki/Variable:List
+- https://www.tt-wiki.net/wiki/Releases
 
 ## Tools
 - https://www.locomotiondepot.net/amitrains/tools
