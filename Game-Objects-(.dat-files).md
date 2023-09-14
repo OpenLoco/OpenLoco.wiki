@@ -19,6 +19,7 @@
     - https://github.com/jawsper/locotool
     - https://www.owenrudge.net/download/download?t=10&id=202
     - https://www.wisim-welt.de/filebase/index.php?filebase/40-modding/
+- https://www.spriters-resource.com/pc_computer/chrissawyerslocomotion/
 
 ## Sources
 - https://www.walter1940.de/downloads/
