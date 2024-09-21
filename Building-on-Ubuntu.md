@@ -1,5 +1,7 @@
 OpenLoco is currently only available in 32-bit. As a result, building OpenLoco is a little trickier on Ubuntu. This guide assumes that you are using Ubuntu on the x86-64 (64-bit Intel/AMD) architecture. Following the guide should get you a working version of the game.
 
+**Warning:** Following these instructions on Ubuntu 24.04 may remove needed system packages, preventing the computer from booting. Proceed at your own risk.
+
 ## Installing prerequisites
 First, we'll add support for the i386 architecture (32-bit Intel):
 ```sh
