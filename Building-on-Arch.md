@@ -10,7 +10,11 @@ If there are #'s in front of these specific lines, remove them, save the file an
 ```sh
 $ sudo pacman -S pkg-config gcc-multilib cmake git ninja lib32-openal lib32-sdl2 lib32-libpng ccache
 ```
-Unfortunately, there is package called gtest which is not provided for Arch Linux, at least not for 32-bit systems. We will have to compile from source:
+lib32-gtest doesn't exist in pacman repositories, so you have to pull it from the AUR via an AUR helper such as paru:
+```sh
+$ paru -S lib32-gtest
+```
+Alternatively you can compile it from source:
 ```sh
 $ git clone https://github.com/google/googletest.git
 $ cd googletest
