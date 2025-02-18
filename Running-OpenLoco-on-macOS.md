@@ -7,21 +7,15 @@ A solution to this [has been found](https://github.com/OpenLoco/OpenLoco/pull/16
 You will need:
 * A copy of the Locomotion game files (installed; you can use [innoextract](https://constexpr.org/innoextract/) if you only have the setup file)
 * A recent [Windows release of OpenLoco](https://github.com/OpenLoco/OpenLoco/releases)
-* A recent version of the [Wineskin Winery](https://github.com/Gcenx/WineskinServer/releases/tag/V1.8.4)
+* Wine, this can be installed using Brew (package manager of Mac OS)
 
-## Creating an app bundle
+## Running OpenLoco.exe
 
-Run the Wineskin Winery. First, we have to install a Wine engine, e.g. `WS11WineCX64Bit21.2.0`. Then, install a Wineskin wrapper, e.g. 
-`Wineskin-2.9.1.1`.
+Once Wine is installed you should be able to run openLoco.exe from a terminal window either by using cd to navigate to your OpenLoco folder or using the full path to the exe, for example:
 
-Now, click 'Create New Blank Wrapper'. We suggest naming it `OpenLoco`. This will create a new wrapper in `/Users/you/Applications/Wineskin/OpenLoco.app`, but you can move it anywhere.
+`wine /Volumes/Macintosh\ HD/Users/YOUR_USER/Applications/OpenLoco-v25.01-Win32/OpenLoco.exe`
 
-Next, open the Wineskin wrapper settings. You can do this by right clicking `OpenLoco.app` -> "Browse Contents" -> open Wineskin.app.
+Once running the game will ask for the location of the original Locomotion game files. 
 
-In the welcome window, click the 'Advanced'. There, choose the Configuration tab. Browse for the OpenLoco executable on your system. Save settings and close the wrapper settings window.
-
-## Running OpenLoco
-
-You should be all set now! Double click the OpenLoco.app bundle to get started. You should be prompted to "Select your locomotion install path". Browse to the right folder to see "OpenLoco: Starting for the first time..."
 
 Enjoy!
