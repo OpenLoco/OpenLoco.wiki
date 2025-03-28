@@ -16,6 +16,7 @@ Issue(s)                                                | Description
 [#1354](https://github.com/OpenLoco/OpenLoco/issues/1354) | Added a cheat to display locked vehicles.
 [#1664](https://github.com/OpenLoco/OpenLoco/issues/1664) | Allow modifying scenario options in-game (cheat menu).
 [#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Add cheat to instantly win any scenario/challenge.
+[#2151](https://github.com/OpenLoco/OpenLoco/issues/2151) | Add a cheat to disable the loading penalty at stations when vehicle length exceeds station length.
 
 ## Gameplay
 Issue(s)                                                | Description
@@ -67,10 +68,17 @@ Issue(s)                                                | Description
 [#1837](https://github.com/OpenLoco/OpenLoco/issues/1837) | Add search/filter functionality to object selection window.
 [#1934](https://github.com/OpenLoco/OpenLoco/issues/1934) | Present a list of objects that failed to load, instead of just the last one.
 [#1963](https://github.com/OpenLoco/OpenLoco/issues/1963) | Make news sound effects optional through message settings window.
+[#2019](https://github.com/OpenLoco/OpenLoco/issues/2019) | Allow mouse scrolling on +/- stepper widgets to change their values.
+[#2078](https://github.com/OpenLoco/OpenLoco/pull/2078)   | Building construction ghosts now show finished buildings instead of scaffolding.
+[#2036](https://github.com/OpenLoco/OpenLoco/issues/2036) | Vehicle object selection is now split into tabs by vehicle subtype.
+[#2116](https://github.com/OpenLoco/OpenLoco/issues/2116) | Allow hiding vanilla and/or custom objects in object selection window.
+[#2148](https://github.com/OpenLoco/OpenLoco/issues/2148) | Build vehicle window: add search box and filters for cargo and powered/unpowered.
 
 ## Shortcuts
 Issue(s)                                                | Description
 --------                                                | -----------
+[#56](https://github.com/OpenLoco/OpenLoco/issues/56)   | Fix yellow build direction arrows & construction marker ghosts being left behind when closing windows with a shortcut.
+[#61](https://github.com/OpenLoco/OpenLoco/issues/61)   | Placing headquarters now respects the building rotation shortcut.
 [#380](https://github.com/OpenLoco/OpenLoco/issues/380) | Make keypad enter work the same as normal enter.
 [#784](https://github.com/OpenLoco/OpenLoco/issues/784) | Optional keyboard shortcuts for construction window.
 [#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
