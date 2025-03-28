@@ -15,6 +15,7 @@ Issue(s)                                                | Description
 [#1316](https://github.com/OpenLoco/OpenLoco/issues/1316) | Added a cheat to allow building locked vehicles.
 [#1354](https://github.com/OpenLoco/OpenLoco/issues/1354) | Added a cheat to display locked vehicles.
 [#1664](https://github.com/OpenLoco/OpenLoco/issues/1664) | Allow modifying scenario options in-game (cheat menu).
+[#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Add cheat to instantly win any scenario/challenge.
 
 ## Gameplay
 Issue(s)                                                | Description
@@ -32,7 +33,6 @@ Issue(s)                                                | Description
 [#1435](https://github.com/OpenLoco/OpenLoco/issues/1435) | Separate landscape height tool from landscape paint tool.
 [#1666](https://github.com/OpenLoco/OpenLoco/issues/1666) | Allow saving giant (full map) screenshots.
 [#1736](https://github.com/OpenLoco/OpenLoco/issues/1736) | Allow disabling town renewal/expansion/growth (options menu).
-[#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Add cheat to instantly win any scenario/challenge.
 [#1973](https://github.com/OpenLoco/OpenLoco/issues/1973) | Allow reversing a vehicle's route order table.
 
 ## GUI
