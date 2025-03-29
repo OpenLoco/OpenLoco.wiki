@@ -24,25 +24,31 @@ Issue(s)                                                | Description
 |                                                       | Allow player to remove roads that are in use.
 |                                                       | Towns can now always be renamed (As seen in OpenTTD).
 [#122](https://github.com/OpenLoco/OpenLoco/issues/122) | Allow vehicles to be cloned from the vehicle window.
+[#126](https://github.com/OpenLoco/OpenLoco/issues/126), [#358](https://github.com/OpenLoco/OpenLoco/issues/358) | Station size limitations ("Station too spread out!") can now be disabled (though still max 80 tiles per station).
 [#163](https://github.com/OpenLoco/OpenLoco/issues/163) | Remove terraforming limits outside of scenario editor.
 [#366](https://github.com/OpenLoco/OpenLoco/issues/366) | Fix people and mail cargo incorrectly delivered to far away stations (Original Bug).
 [#523](https://github.com/OpenLoco/OpenLoco/issues/523) | Holding the construction window's build or remove button will keep repeating the action.
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
 [#1170](https://github.com/OpenLoco/OpenLoco/issues/1170) | Add option to disable train reversing at signals.
+[#1180](https://github.com/OpenLoco/OpenLoco/issues/1180) | Separate trees/buildings/scenery see-through toggles.
 [#1238](https://github.com/OpenLoco/OpenLoco/issues/1238) | Mountain tool is now a toggle, making it possible to specify the mountain table size.
 [#1284](https://github.com/OpenLoco/OpenLoco/issues/1284) | Added automatic loan repayment option in company finances window.
 [#1435](https://github.com/OpenLoco/OpenLoco/issues/1435) | Separate landscape height tool from landscape paint tool.
 [#1666](https://github.com/OpenLoco/OpenLoco/issues/1666) | Allow saving giant (full map) screenshots.
 [#1736](https://github.com/OpenLoco/OpenLoco/issues/1736) | Allow disabling town renewal/expansion/growth (options menu).
 [#1973](https://github.com/OpenLoco/OpenLoco/issues/1973) | Allow reversing a vehicle's route order table.
-[#2234](https://github.com/OpenLoco/OpenLoco/issues/2234) | Max terraform tool sizes have been increased from 10x10 to 64x64
+[#2234](https://github.com/OpenLoco/OpenLoco/issues/2234) | Max terraform tool sizes have been increased from 10x10 to 64x64.
+[#2578](https://github.com/OpenLoco/OpenLoco/pull/2569)   | Removing overhead or third rail track mods now takes selected section mode into account.
+[#2589](https://github.com/OpenLoco/OpenLoco/pull/2589)   | See-Through Bridges are now part of the viewing options.
 
 ## GUI
 Issue(s)                                                | Description
 --------                                                | -----------
 |                                                       | Playable in a resizable window or fullscreen at desktop resolution.
+[#2](https://github.com/OpenLoco/OpenLoco/issues/2)     | The window limit has been increased from 12 to 64.
 [#77](https://github.com/OpenLoco/OpenLoco/issues/77)   | Add "Exit OpenLoco" to the main menu.
+[#132](https://github.com/OpenLoco/OpenLoco/issues/132)   | Allow setting a preferred owner face to be used for new games.
 [#178](https://github.com/OpenLoco/OpenLoco/issues/178) | Allow zooming to cursor position instead of viewport centre.
 [#192](https://github.com/OpenLoco/OpenLoco/issues/192) | The option window now includes OpenLoco-specific settings.
 [#203](https://github.com/OpenLoco/OpenLoco/issues/203) | Support multiple languages by loading text strings from YAML files.
@@ -76,6 +82,12 @@ Issue(s)                                                | Description
 [#2116](https://github.com/OpenLoco/OpenLoco/issues/2116) | Allow hiding vanilla and/or custom objects in object selection window.
 [#2148](https://github.com/OpenLoco/OpenLoco/issues/2148) | Build vehicle window: add search box and filters for cargo and powered/unpowered.
 [#2228](https://github.com/OpenLoco/OpenLoco/pull/2228)   | Landscape painting is now a separate mode of the adjust land tool, toggled by a paintbrush icon.
+[#2328](https://github.com/OpenLoco/OpenLoco/pull/2328)   | In the landscape generation window, water options are now presented in a separate tab.
+[#2578](https://github.com/OpenLoco/OpenLoco/pull/2578)   | Scrollbars are now hidden if the scrollable widget is not actually overflowing.
+[#2579](https://github.com/OpenLoco/OpenLoco/pull/2579)   | Reworked error window to improve text contrast.
+[#2600](https://github.com/OpenLoco/OpenLoco/pull/2600)   | The landscape can now be regenerated from all tabs in the Landscape Generation window.
+[#2629](https://github.com/OpenLoco/OpenLoco/pull/2629)   | The object selection window now groups relevant object tabs together. The landscape can now be regenerated from all tabs in the Landscape Generation window.
+[#2666](https://github.com/OpenLoco/OpenLoco/pull/2666)   | The charts in the company list window can now be resized.
 
 ## Shortcuts
 Issue(s)                                                | Description
@@ -87,7 +99,7 @@ Issue(s)                                                | Description
 [#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
 [#1310](https://github.com/OpenLoco/OpenLoco/issues/1310) | Added keyboard shortcuts for changing the game simulation speed.
 [#1484](https://github.com/OpenLoco/OpenLoco/issues/1484) | Hold shift when placing a vehicle to start it immediately.
-[#1180](https://github.com/OpenLoco/OpenLoco/issues/1180) | Separate trees/buildings/scenery see-through toggles.
+[#2509](https://github.com/OpenLoco/OpenLoco/issues/2509) | The options window can now be opened with a keyboard shortcut (unassigned by default).
 
 ## Technical
 Issue(s)                                                | Description
@@ -95,5 +107,19 @@ Issue(s)                                                | Description
 [#12](https://github.com/OpenLoco/OpenLoco/issues/12), [#14](https://github.com/OpenLoco/OpenLoco/issues/14), [#50](https://github.com/OpenLoco/OpenLoco/issues/50) | Support for Linux and macOS.
 [#20](https://github.com/OpenLoco/OpenLoco/issues/20)   | Support graphics data files from Stream distribution.
 [#79](https://github.com/OpenLoco/OpenLoco/issues/79)   | Disable file existence and size checks.<br>Store `game.cfg`, `plugin.dat` and `scores.dat` in: <br>Linux: `~/.config/openloco`<br>macOS: `~/Library/Application Support/OpenLoco`<br>Windows: `%APPDATA%\OpenLoco`
-[#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Default saved game directory is now in OpenLoco user directory.
+[#690](https://github.com/OpenLoco/OpenLoco/pull/690), [#2324](https://github.com/OpenLoco/OpenLoco/pull/2324) | Default saved game and landscapes directories are now in OpenLoco user directory.
 [#1600](https://github.com/OpenLoco/OpenLoco/issues/1600) | Allow running OpenLoco through Wine on Apple Silicon Macs
+[#1668](https://github.com/OpenLoco/OpenLoco/issues/1668) | Crash when setting preferred currency to an object that no longer exists. (original bug)
+[#1687](https://github.com/OpenLoco/OpenLoco/issues/1687) | Objects can be placed in sub folders in new custom object folder.
+
+## Landscape creation
+Issue(s)                                                  | Description
+--------                                                  | -----------
+[#1941](https://github.com/OpenLoco/OpenLoco/pull/1941)   | Landscapes can now be generated directly from 384x384 PNG images.
+[#2597](https://github.com/OpenLoco/OpenLoco/pull/2597)   | The map generator now allows carving rivers through the landscape.
+
+## Assets
+Issue(s)                                                  | Description
+--------                                                  | -----------
+[#2697](https://github.com/OpenLoco/OpenLoco/pull/2697), [#2859](https://github.com/OpenLoco/OpenLoco/pull/2859) | Add OpenGraphics custom assets.
+[#2816](https://github.com/OpenLoco/OpenLoco/pull/2816)   | Add Swedish localisation.
