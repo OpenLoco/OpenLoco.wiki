@@ -30,11 +30,13 @@ Issue(s)                                                | Description
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
 [#1170](https://github.com/OpenLoco/OpenLoco/issues/1170) | Add option to disable train reversing at signals.
+[#1238](https://github.com/OpenLoco/OpenLoco/issues/1238) | Mountain tool is now a toggle, making it possible to specify the mountain table size.
 [#1284](https://github.com/OpenLoco/OpenLoco/issues/1284) | Added automatic loan repayment option in company finances window.
 [#1435](https://github.com/OpenLoco/OpenLoco/issues/1435) | Separate landscape height tool from landscape paint tool.
 [#1666](https://github.com/OpenLoco/OpenLoco/issues/1666) | Allow saving giant (full map) screenshots.
 [#1736](https://github.com/OpenLoco/OpenLoco/issues/1736) | Allow disabling town renewal/expansion/growth (options menu).
 [#1973](https://github.com/OpenLoco/OpenLoco/issues/1973) | Allow reversing a vehicle's route order table.
+[#2234](https://github.com/OpenLoco/OpenLoco/issues/2234) | Max terraform tool sizes have been increased from 10x10 to 64x64
 
 ## GUI
 Issue(s)                                                | Description
@@ -73,6 +75,7 @@ Issue(s)                                                | Description
 [#2036](https://github.com/OpenLoco/OpenLoco/issues/2036) | Vehicle object selection is now split into tabs by vehicle subtype.
 [#2116](https://github.com/OpenLoco/OpenLoco/issues/2116) | Allow hiding vanilla and/or custom objects in object selection window.
 [#2148](https://github.com/OpenLoco/OpenLoco/issues/2148) | Build vehicle window: add search box and filters for cargo and powered/unpowered.
+[#2228](https://github.com/OpenLoco/OpenLoco/pull/2228)   | Landscape painting is now a separate mode of the adjust land tool, toggled by a paintbrush icon.
 
 ## Shortcuts
 Issue(s)                                                | Description
@@ -84,6 +87,7 @@ Issue(s)                                                | Description
 [#1079](https://github.com/OpenLoco/OpenLoco/issues/1079) | Allow rotating buildings in town list by keyboard shortcut.
 [#1310](https://github.com/OpenLoco/OpenLoco/issues/1310) | Added keyboard shortcuts for changing the game simulation speed.
 [#1484](https://github.com/OpenLoco/OpenLoco/issues/1484) | Hold shift when placing a vehicle to start it immediately.
+[#1180](https://github.com/OpenLoco/OpenLoco/issues/1180) | Separate trees/buildings/scenery see-through toggles.
 
 ## Technical
 Issue(s)                                                | Description
