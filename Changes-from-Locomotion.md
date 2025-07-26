@@ -26,7 +26,6 @@ Issue(s)                                                | Description
 [#122](https://github.com/OpenLoco/OpenLoco/issues/122) | Allow vehicles to be cloned from the vehicle window.
 [#126](https://github.com/OpenLoco/OpenLoco/issues/126), [#358](https://github.com/OpenLoco/OpenLoco/issues/358) | Station size limitations ("Station too spread out!") can now be disabled (though still max 80 tiles per station).
 [#163](https://github.com/OpenLoco/OpenLoco/issues/163) | Remove terraforming limits outside of scenario editor.
-[#366](https://github.com/OpenLoco/OpenLoco/issues/366) | Fix people and mail cargo incorrectly delivered to far away stations (Original Bug).
 [#523](https://github.com/OpenLoco/OpenLoco/issues/523) | Holding the construction window's build or remove button will keep repeating the action.
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
@@ -48,7 +47,7 @@ Issue(s)                                                | Description
 |                                                       | Playable in a resizable window or fullscreen at desktop resolution.
 [#2](https://github.com/OpenLoco/OpenLoco/issues/2)     | The window limit has been increased from 12 to 64.
 [#77](https://github.com/OpenLoco/OpenLoco/issues/77)   | Add "Exit OpenLoco" to the main menu.
-[#132](https://github.com/OpenLoco/OpenLoco/issues/132)   | Allow setting a preferred owner face to be used for new games.
+[#132](https://github.com/OpenLoco/OpenLoco/issues/132) | Allow setting a preferred owner face to be used for new games.
 [#178](https://github.com/OpenLoco/OpenLoco/issues/178) | Allow zooming to cursor position instead of viewport centre.
 [#192](https://github.com/OpenLoco/OpenLoco/issues/192) | The option window now includes OpenLoco-specific settings.
 [#203](https://github.com/OpenLoco/OpenLoco/issues/203) | Support multiple languages by loading text strings from YAML files.
@@ -68,7 +67,7 @@ Issue(s)                                                | Description
 [#1291](https://github.com/OpenLoco/OpenLoco/issues/1291) | Modified the time panel date format to display day.
 [#1350](https://github.com/OpenLoco/OpenLoco/issues/1350) | Show vehicle obsolete date in build vehicle window.
 [#1433](https://github.com/OpenLoco/OpenLoco/issues/1433) | For tracked vehicles, show the length in the vehicle details window and object selection.
-[#1457](https://github.com/OpenLoco/OpenLoco/issues/1457) | Added option to invert right-mouse panning the game view.
+[#1457](https://github.com/OpenLoco/OpenLoco/issues/1457), [#2457](https://github.com/OpenLoco/OpenLoco/issues/2457) | Added option to invert right-mouse panning the game view and scroll views.
 [#1543](https://github.com/OpenLoco/OpenLoco/issues/1543) | For multi-car vehicles, show the car count in vehicle details window.
 [#1608](https://github.com/OpenLoco/OpenLoco/issues/1608) | Added character limit label in text input windows.
 [#1623](https://github.com/OpenLoco/OpenLoco/issues/1623) | Title screen music volume is now bound to the music volume setting.
@@ -118,8 +117,14 @@ Issue(s)                                                  | Description
 [#1941](https://github.com/OpenLoco/OpenLoco/pull/1941)   | Landscapes can now be generated directly from 384x384 PNG images.
 [#2597](https://github.com/OpenLoco/OpenLoco/pull/2597)   | The map generator now allows carving rivers through the landscape.
 
-## Assets
+## Fixed bugs from the original game
 Issue(s)                                                  | Description
 --------                                                  | -----------
-[#2697](https://github.com/OpenLoco/OpenLoco/pull/2697), [#2859](https://github.com/OpenLoco/OpenLoco/pull/2859) | Add OpenGraphics custom assets.
+[#366](https://github.com/OpenLoco/OpenLoco/issues/366)   | Fix people and mail cargo incorrectly delivered to far away stations.
+[#3013](https://github.com/OpenLoco/OpenLoco/pull/3013)   | Fix issue causing AI to potentially miscalculate town cargo types.
+
+## Assets
+Pull(s)                                                   | Description
+--------                                                  | -----------
+[#2697](https://github.com/OpenLoco/OpenLoco/pull/2697), [#2859](https://github.com/OpenLoco/OpenLoco/pull/2859), [#3047](https://github.com/OpenLoco/OpenLoco/pull/3047) | Add OpenGraphics custom assets.
 [#2816](https://github.com/OpenLoco/OpenLoco/pull/2816)   | Add Swedish localisation.
