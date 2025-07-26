@@ -40,6 +40,8 @@ Issue(s)                                                | Description
 [#2234](https://github.com/OpenLoco/OpenLoco/issues/2234) | Max terraform tool sizes have been increased from 10x10 to 64x64.
 [#2578](https://github.com/OpenLoco/OpenLoco/pull/2569)   | Removing overhead or third rail track mods now takes selected section mode into account.
 [#2589](https://github.com/OpenLoco/OpenLoco/pull/2589)   | See-Through Bridges are now part of the viewing options.
+[#3073](https://github.com/OpenLoco/OpenLoco/pull/3073)   | Track/road/station construction can now be done by dragging the construction marker.
+[#3080](https://github.com/OpenLoco/OpenLoco/issues/3080) | The station window can now list vehicles stopping at the station by vehicle type.
 
 ## GUI
 Issue(s)                                                | Description
@@ -59,7 +61,7 @@ Issue(s)                                                | Description
 [#762](https://github.com/OpenLoco/OpenLoco/issues/762) | The vehicle window now uses buttons for local/express mode.
 [#831](https://github.com/OpenLoco/OpenLoco/issues/831) | Add a tile inspector, allowing inspection of tile element data (read-only).
 [#853](https://github.com/OpenLoco/OpenLoco/issues/853) | Allow unlocking FPS by detaching game logic from rendering.
-[#856](https://github.com/OpenLoco/OpenLoco/issues/856) | Allow filtering the vehicle list by station or cargo type.
+[#856](https://github.com/OpenLoco/OpenLoco/issues/856) | Allow filtering the vehicle list by cargo type.
 [#857](https://github.com/OpenLoco/OpenLoco/issues/857) | Remember last save directory in configuration variable.
 [#923](https://github.com/OpenLoco/OpenLoco/issues/923) | Tween (linear interpolate) entities when frame limiter is uncapped for smoother movement.
 [#1271](https://github.com/OpenLoco/OpenLoco/issues/1271) | Vehicles display their total capacity in the cargo window.
@@ -88,7 +90,7 @@ Issue(s)                                                | Description
 [#2629](https://github.com/OpenLoco/OpenLoco/pull/2629)   | The object selection window now groups relevant object tabs together. The landscape can now be regenerated from all tabs in the Landscape Generation window.
 [#2666](https://github.com/OpenLoco/OpenLoco/pull/2666)   | The charts in the company list window can now be resized.
 
-## Shortcuts
+## Keyboard shortcuts
 Issue(s)                                                | Description
 --------                                                | -----------
 [#56](https://github.com/OpenLoco/OpenLoco/issues/56)   | Fix yellow build direction arrows & construction marker ghosts being left behind when closing windows with a shortcut.
