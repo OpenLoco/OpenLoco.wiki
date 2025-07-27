@@ -42,6 +42,7 @@ Issue(s)                                                | Description
 [#2589](https://github.com/OpenLoco/OpenLoco/pull/2589)   | See-Through Bridges are now part of the viewing options.
 [#3073](https://github.com/OpenLoco/OpenLoco/pull/3073)   | Track/road/station construction can now be done by dragging the construction marker.
 [#3080](https://github.com/OpenLoco/OpenLoco/issues/3080) | The station window can now list vehicles stopping at the station by vehicle type.
+[#3087](https://github.com/OpenLoco/OpenLoco/pull/3087)   | Allow replacing existing station elements directly in the station construction tool.
 
 ## GUI
 Issue(s)                                                | Description
@@ -59,7 +60,7 @@ Issue(s)                                                | Description
 [#347](https://github.com/OpenLoco/OpenLoco/issues/347) | Screenshots are now saved in PNG format.
 [#451](https://github.com/OpenLoco/OpenLoco/issues/451) | Optionally show an FPS counter at the top of the screen.
 [#762](https://github.com/OpenLoco/OpenLoco/issues/762) | The vehicle window now uses buttons for local/express mode.
-[#831](https://github.com/OpenLoco/OpenLoco/issues/831) | Add a tile inspector, allowing inspection of tile element data (read-only).
+[#831](https://github.com/OpenLoco/OpenLoco/issues/831), [#3095](https://github.com/OpenLoco/OpenLoco/issues/3095) | Add a tile inspector, allowing inspection of tile element data (read-only) during scenario play and in the scenario editor when cheat/debug tools are enabled.
 [#853](https://github.com/OpenLoco/OpenLoco/issues/853) | Allow unlocking FPS by detaching game logic from rendering.
 [#856](https://github.com/OpenLoco/OpenLoco/issues/856) | Allow filtering the vehicle list by cargo type.
 [#857](https://github.com/OpenLoco/OpenLoco/issues/857) | Remember last save directory in configuration variable.
@@ -89,6 +90,7 @@ Issue(s)                                                | Description
 [#2600](https://github.com/OpenLoco/OpenLoco/pull/2600)   | The landscape can now be regenerated from all tabs in the Landscape Generation window.
 [#2629](https://github.com/OpenLoco/OpenLoco/pull/2629)   | The object selection window now groups relevant object tabs together. The landscape can now be regenerated from all tabs in the Landscape Generation window.
 [#2666](https://github.com/OpenLoco/OpenLoco/pull/2666)   | The charts in the company list window can now be resized.
+[#2897](https://github.com/OpenLoco/OpenLoco/pull/2897)   | Individual vehicle components can now be repainted from the Vehicle Details tab.
 
 ## Keyboard shortcuts
 Issue(s)                                                | Description
@@ -124,6 +126,7 @@ Issue(s)                                                  | Description
 --------                                                  | -----------
 [#366](https://github.com/OpenLoco/OpenLoco/issues/366)   | Fix people and mail cargo incorrectly delivered to far away stations.
 [#3013](https://github.com/OpenLoco/OpenLoco/pull/3013)   | Fix issue causing AI to potentially miscalculate town cargo types.
+[#3096](https://github.com/OpenLoco/OpenLoco/pull/3096)   | Fix buildings being removed over time in the scenario editor.
 
 ## Assets
 Pull(s)                                                   | Description
