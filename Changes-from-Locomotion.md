@@ -91,6 +91,7 @@ Issue(s)                                                | Description
 [#2629](https://github.com/OpenLoco/OpenLoco/pull/2629)   | The object selection window now groups relevant object tabs together. The landscape can now be regenerated from all tabs in the Landscape Generation window.
 [#2666](https://github.com/OpenLoco/OpenLoco/pull/2666)   | The charts in the company list window can now be resized.
 [#2897](https://github.com/OpenLoco/OpenLoco/pull/2897)   | Individual vehicle components can now be repainted from the Vehicle Details tab.
+[#3104](https://github.com/OpenLoco/OpenLoco/issues/3104) | Landscape generation confirmation prompts are now modal.
 
 ## Keyboard shortcuts
 Issue(s)                                                | Description
