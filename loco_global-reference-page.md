@@ -166,4 +166,4 @@ Known Offsets
 | 0x0112C185 | 1 | _112C185 |
 | 0x00F00166 | 1 | _constructAtElementPositionFlags |
 | 0x00F0015C | 1 | _F0015C |
-| 0x0113E21C | 1 | _totalPhysicalMemory |
+| 0x0113E21C | 1 | _totalPhysicalMemory | #3377 |
