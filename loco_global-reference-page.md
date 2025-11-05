@@ -49,8 +49,8 @@ Known Offsets
 | 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent |
 | 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks |
 | 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId |
-| 0x011364F0 | 2 | _trackTypesForTab |
-| 0x011364EC | 2 | _numTrackTypeTabs |
+| 0x011364F0 | 2 | _trackTypesForTab | #3378 |
+| 0x011364EC | 2 | _numTrackTypeTabs | #3378 |
 | 0x01136470 | 2 | _lastPlacedWall |
 | 0x004F865C | 2 | _vehicle_arr_4F865C |
 | 0x0112C744 | 2 | _lastPlacedAirportStationId |
@@ -81,14 +81,14 @@ Known Offsets
 | 0x01136114 | 1 | _vehicleUpdate_var_1136114 |
 | 0x0113625E | 1 | _ghostVehiclePos |
 | 0x0113DC78 | 1 | _113DC78 |
-| 0x011364E8 | 1 | _buildTargetVehicle |
+| 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
 | 0x011364A0 | 1 | __11364A0 |
 | 0x01136496 | 1 | _treeRotation |
 | 0x0113646D | 1 | _vehicleUpdate_helicopterTargetYaw |
 | 0x0113646C | 1 | _vehicleUpdate_initialStatus |
 | 0x01136458 | 1 | _1136458 |
-| 0x0113626A | 1 | _availableVehicles |
-| 0x01136268 | 1 | _numAvailableVehicles |
+| 0x0113626A | 1 | _availableVehicles | #3378 |
+| 0x01136268 | 1 | _numAvailableVehicles | #3378 |
 | 0x01136258 | 1 | _backupZ |
 | 0x0113611C | 1 | _vehicleUpdate_1 |
 | 0x01136254 | 1 | _backupY |
