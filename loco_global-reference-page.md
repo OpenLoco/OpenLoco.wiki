@@ -108,7 +108,7 @@ Known Offsets
 | 0x009DA3D4 | 1 | _9DA3D4 | #3376 |
 | 0x009CCA34 | 1 | _header |
 | 0x009C870D | 1 | _lastPortOption |
-| 0x009C645C | 1 | _companyColours |
+| 0x009C645C | 1 | _companyColours | #3379 |
 | 0x00525BB0 | 1 | _vehicleUpdate_helicopterAirportMovement |
 | 0x00523508 | 1 | _523508 | #3376 |
 | 0x005233B6 | 1 | _currentModalType | #3376 |
