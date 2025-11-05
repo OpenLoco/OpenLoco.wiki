@@ -8,8 +8,8 @@
 Known Offsets
 * The `GameState` struct starts at `0x00525E18`, has a length of `0x004A0644` (or 4,851,268 bytes) and ends at `0x009C645C`.
 
-| address | count | names |
-| ------- | ----- | ----- |
+| address | count | names | pr |
+| ------- | ----- | ----- | --- |
 | 0x01136073 | 6 | _byte_1136073 |
 | 0x01135F52 | 5 | _1135F52 |
 | 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos |
@@ -28,7 +28,7 @@ Known Offsets
 | 0x00F24942 | 3 | _constructionArrowLocation, _constructionArrowPos |
 | 0x00F252A4 | 3 | _hoveredStationId |
 | 0x01136072 | 3 | _byte_1136072 |
-| 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick |
+| 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick | #3376 |
 | 0x009C870C | 3 | _lastTownOption |
 | 0x01136124 | 3 | _vehicleUpdate_frontBogie |
 | 0x00508F09 | 3 | _suppressErrorSound |
@@ -55,7 +55,7 @@ Known Offsets
 | 0x004F865C | 2 | _vehicle_arr_4F865C |
 | 0x0112C744 | 2 | _lastPlacedAirportStationId |
 | 0x0050D161 | 2 | _isPartialLoaded |
-| 0x00508F10 | 2 | __508F10, _flags |
+| 0x00508F10 | 2 | __508F10, _flags | #3376 |
 | 0x01136120 | 2 | _vehicleUpdate_2 |
 | 0x01136264 | 2 | _1136264, _ghostAirportNode |
 | 0x0050BF68 | 2 | _50BF68, _byte_50BF68 |
@@ -105,20 +105,20 @@ Known Offsets
 | 0x0112C59C | 1 | _unk3PosBaseZ112C59C |
 | 0x00E0C3F4 | 1 | _rt2 |
 | 0x00E0C3C6 | 1 | _word_E0C3C6 |
-| 0x009DA3D4 | 1 | _9DA3D4 |
+| 0x009DA3D4 | 1 | _9DA3D4 | #3376 |
 | 0x009CCA34 | 1 | _header |
 | 0x009C870D | 1 | _lastPortOption |
 | 0x009C645C | 1 | _companyColours |
 | 0x00525BB0 | 1 | _vehicleUpdate_helicopterAirportMovement |
-| 0x00523508 | 1 | _523508 |
-| 0x005233B6 | 1 | _currentModalType |
-| 0x0052334E | 1 | _thousandthTickCounter |
+| 0x00523508 | 1 | _523508 | #3376 |
+| 0x005233B6 | 1 | _currentModalType | #3376 |
+| 0x0052334E | 1 | _thousandthTickCounter | #3376 |
 | 0x00522096 | 1 | _ghostVisibilityFlags |
 | 0x00522093 | 1 | _ghostRemovalTrackObjectId |
 | 0x0050D5AC | 1 | _50D5AC |
 | 0x0050D514 | 1 | _unk_50D514 |
 | 0x0050D148 | 1 | _50D144refCount |
-| 0x0050C19E | 1 | _last_tick_time |
+| 0x0050C19E | 1 | _last_tick_time | #3376 |
 | 0x0050AEAD | 1 | _isFirstTime |
 | 0x0050A018 | 1 | _mapTooltipFormatArguments |
 | 0x0050A004 | 1 | _50A004 |
@@ -134,7 +134,7 @@ Known Offsets
 | 0x001135F7C | 1 | _1135F7C |
 | 0x00112C786 | 1 | _lastSelectedStation |
 | 0x00E0C3E4 | 1 | _rt1 |
-| 0x00E3F0B8 | 1 | _gCurrentRotation |
+| 0x00E3F0B8 | 1 | _gCurrentRotation | #3376 |
 | 0x0112C59B | 1 | _queryTrackRoadPlacementFlags |
 | 0x00F00138 | 1 | _F00138 |
 | 0x0112C519 | 1 | _trackRoadObjType112C519 |
