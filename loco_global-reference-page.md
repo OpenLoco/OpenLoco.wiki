@@ -67,7 +67,7 @@ Known Offsets
 | 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation |
 | 0x00112C181 | 1 | _tabObjectCounts |
 | 0x01135FA6 | 1 | _findTrackNetworkFlags |
-| 0x011360FC | 1 | _11360FC |
+| 0x011360FC | 1 | _11360FC | #3380 |
 | 0x0112C7F2 | 1 | _byte_112C7F2 |
 | 0x0112C7D2 | 1 | _industry |
 | 0x0112C7A9 | 1 | _112C7A9 |
@@ -89,17 +89,17 @@ Known Offsets
 | 0x01136458 | 1 | _1136458 |
 | 0x0113626A | 1 | _availableVehicles | #3378 |
 | 0x01136268 | 1 | _numAvailableVehicles | #3378 |
-| 0x01136258 | 1 | _backupZ |
+| 0x01136258 | 1 | _backupZ | #3380 |
 | 0x0113611C | 1 | _vehicleUpdate_1 |
-| 0x01136254 | 1 | _backupY |
-| 0x01136250 | 1 | _backupX |
-| 0x0113624C | 1 | _backup2C |
-| 0x01136248 | 1 | _backup2E |
-| 0x01136240 | 1 | _backupVeh0 |
+| 0x01136254 | 1 | _backupY | #3380 |
+| 0x01136250 | 1 | _backupX | #3380 |
+| 0x0113624C | 1 | _backup2C | #3380 |
+| 0x01136248 | 1 | _backup2E | #3380 |
+| 0x01136240 | 1 | _backupVeh0 | #3380 |
 | 0x0113623B | 1 | _vehicleMangled_113623B |
-| 0x0113621D | 1 | _headId_113621D |
+| 0x0113621D | 1 | _headId_113621D | #3380 |
 | 0x0112C59E | 1 | _unk3Rot112C59E |
-| 0x01136140 | 1 | _1136140 |
+| 0x01136140 | 1 | _1136140 | #3380 |
 | 0x0112C59F | 1 | _createTrackRoadCommandBridge0 |
 | 0x0112C3C2 | 1 | _unk1Pos112C3C2 |
 | 0x0112C59C | 1 | _unk3PosBaseZ112C59C |
