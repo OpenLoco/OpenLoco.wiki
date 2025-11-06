@@ -13,7 +13,7 @@ You will need:
 
 Once Wine is installed you should be able to run openLoco.exe from a terminal window either by using cd to navigate to your OpenLoco folder or using the full path to the exe, for example:
 
-`wine /Volumes/Macintosh\ HD/Users/YOUR_USER/Applications/OpenLoco-v25.01-Win32/OpenLoco.exe`
+`wine /Volumes/Macintosh\ HD/Users/YOUR_USER/Applications/OpenLoco-v25.11-Win32/OpenLoco.exe`
 
 Once running the game will ask for the location of the original Locomotion game files. 
 
