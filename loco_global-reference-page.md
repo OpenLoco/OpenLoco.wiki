@@ -11,7 +11,7 @@ Known Offsets
 | address | count | names | pr |
 | ------- | ----- | ----- | --- |
 | 0x01136073 | 6 | _byte_1136073 |
-| 0x01135F52 | 5 | _1135F52 |
+| 0x01135F52 | 5 | _1135F52 | #3383 |
 | 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos |
 | 0x0113612C | 5 | _vehicleUpdate_var_113612C |
 | 0x0113642A | 5 | _113642A, _lastCreatedVehicleId |
@@ -76,7 +76,7 @@ Known Offsets
 | 0x0112C68C | 1 | _filter |
 | 0x0112C5A1 | 1 | _createTrackRoadCommandBridge2 |
 | 0x0112C5A0 | 1 | _createTrackRoadCommandBridge1 |
-| 0x01135F3E | 1 | _cState |
+| 0x01135F3E | 1 | _cState | #3383 |
 | 0x01136168 | 1 | _vehicleUpdate_targetZ | #3381 |
 | 0x01136114 | 1 | _vehicleUpdate_var_1136114 |
 | 0x0113625E | 1 | _ghostVehiclePos |
@@ -113,8 +113,8 @@ Known Offsets
 | 0x00523508 | 1 | _523508 | #3376 |
 | 0x005233B6 | 1 | _currentModalType | #3376 |
 | 0x0052334E | 1 | _thousandthTickCounter | #3376 |
-| 0x00522096 | 1 | _ghostVisibilityFlags |
-| 0x00522093 | 1 | _ghostRemovalTrackObjectId |
+| 0x00522096 | 1 | _ghostVisibilityFlags | #3383 |
+| 0x00522093 | 1 | _ghostRemovalTrackObjectId | #3383 |
 | 0x0050D5AC | 1 | _50D5AC |
 | 0x0050D514 | 1 | _unk_50D514 |
 | 0x0050D148 | 1 | _50D144refCount |
