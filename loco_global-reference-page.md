@@ -115,8 +115,8 @@ Known Offsets
 | 0x0052334E | 1 | _thousandthTickCounter | #3376 |
 | 0x00522096 | 1 | _ghostVisibilityFlags | #3383 |
 | 0x00522093 | 1 | _ghostRemovalTrackObjectId | #3383 |
-| 0x0050D5AC | 1 | _50D5AC |
-| 0x0050D514 | 1 | _unk_50D514 |
+| 0x0050D5AC | 1 | _50D5AC | #3388 |
+| 0x0050D514 | 1 | _unk_50D514 | #3388 |
 | 0x0050D148 | 1 | _50D144refCount |
 | 0x0050C19E | 1 | _last_tick_time | #3376 |
 | 0x0050AEAD | 1 | _isFirstTime |
