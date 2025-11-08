@@ -22,7 +22,7 @@ Known Offsets
 | 0x0112C1C5 | 4 | _112C1C5, _objectSelectionMeta |
 | 0x01136075 | 4 | _byte_1136075 |
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
-| 0x0112C826 | 3 | _commonFormatArgs |
+| 0x0112C826 | 3 | _commonFormatArgs | #3390 |
 | 0x00522095 | 3 | _byte_522095 |
 | 0x00F24948 | 3 | _constructionArrowDirection |
 | 0x00F24942 | 3 | _constructionArrowLocation, _constructionArrowPos |
