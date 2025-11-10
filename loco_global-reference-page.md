@@ -10,24 +10,24 @@ Known Offsets
 
 | address | count | names | pr |
 | ------- | ----- | ----- | --- |
-| 0x01136073 | 6 | _byte_1136073 |
+| 0x01136073 | 6 | _byte_1136073 | #3407 |
 | 0x01135F52 | 5 | _1135F52 | #3383 |
 | 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos |
 | 0x0113612C | 5 | _vehicleUpdate_var_113612C |
 | 0x0113642A | 5 | _113642A, _lastCreatedVehicleId |
 | 0x0050D144 | 5 | _50D144, _inUseobjectSelection, _objectSelection |
 | 0x0112C734 | 5 | _lastConstructedAdjoiningStationId |
-| 0x01136074 | 4 | _byte_1136074 |
+| 0x01136074 | 4 | _byte_1136074 | #3407 |
 | 0x0112C730 | 4 | _lastPlacedTrackStationId |
 | 0x0112C1C5 | 4 | _112C1C5, _objectSelectionMeta |
-| 0x01136075 | 4 | _byte_1136075 |
+| 0x01136075 | 4 | _byte_1136075 | #3407 |
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
 | 0x0112C826 | 3 | _commonFormatArgs | #3390 |
 | 0x00522095 | 3 | _byte_522095 |
 | 0x00F24948 | 3 | _constructionArrowDirection |
 | 0x00F24942 | 3 | _constructionArrowLocation, _constructionArrowPos |
 | 0x00F252A4 | 3 | _hoveredStationId |
-| 0x01136072 | 3 | _byte_1136072 |
+| 0x01136072 | 3 | _byte_1136072 | #3407 |
 | 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick | #3376 |
 | 0x009C870C | 3 | _lastTownOption |
 | 0x01136124 | 3 | _vehicleUpdate_frontBogie |
@@ -89,13 +89,13 @@ Known Offsets
 | 0x01136458 | 1 | _1136458 |
 | 0x0113626A | 1 | _availableVehicles | #3378 |
 | 0x01136268 | 1 | _numAvailableVehicles | #3378 |
-| 0x01136258 | 1 | _backupZ | #3380 |
+| 0x01136258 | 1 | _backupZ | #3406 |
 | 0x0113611C | 1 | _vehicleUpdate_1 |
-| 0x01136254 | 1 | _backupY | #3380 |
-| 0x01136250 | 1 | _backupX | #3380 |
-| 0x0113624C | 1 | _backup2C | #3380 |
-| 0x01136248 | 1 | _backup2E | #3380 |
-| 0x01136240 | 1 | _backupVeh0 | #3380 |
+| 0x01136254 | 1 | _backupY | #3406 |
+| 0x01136250 | 1 | _backupX | #3406 |
+| 0x0113624C | 1 | _backup2C | #3406 |
+| 0x01136248 | 1 | _backup2E | #3406 |
+| 0x01136240 | 1 | _backupVeh0 | #3406 |
 | 0x0113623B | 1 | _vehicleMangled_113623B |
 | 0x0113621D | 1 | _headId_113621D | #3380 |
 | 0x0112C59E | 1 | _unk3Rot112C59E |
