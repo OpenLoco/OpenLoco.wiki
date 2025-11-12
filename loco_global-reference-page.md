@@ -36,12 +36,12 @@ Known Offsets
 | 0x01136118 | 3 | _vehicleUpdate_head |
 | 0x01136128 | 3 | _vehicleUpdate_backBogie |
 | 0x0050A006 | 3 | _availableObjects |
-| 0x009C8714 | 2 | _activeOptions |
+| 0x009C8714 | 2 | _activeOptions | #3347 |
 | 0x009C86F8 | 2 | _zoomTicks |
 | 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved |
 | 0x00F00484 | 2 | _byte_F00484, _map |
 | 0x01136156 | 2 | _dragVehicleHead |
-| 0x00525E18 | 2 | _gameState |
+| 0x00525E18 | 2 | _gameState | #3347 |
 | 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved |
 | 0x0113614E | 2 | _dragCarComponent |
 | 0x00E0C3C9 | 2 | _industryLastPlacedId |
@@ -59,8 +59,8 @@ Known Offsets
 | 0x01136120 | 2 | _vehicleUpdate_2 |
 | 0x01136264 | 2 | _1136264, _ghostAirportNode |
 | 0x0050BF68 | 2 | _50BF68, _byte_50BF68 |
-| 0x0050C197 | 2 | _loadErrorCode |
-| 0x0050C198 | 2 | _loadErrorMessage |
+| 0x0050C197 | 2 | _loadErrorCode | #3347 |
+| 0x0050C198 | 2 | _loadErrorMessage | #3347 |
 | 0x00F003D3 | 2 | _F003D3, _landObjectFlags |
 | 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection |
 | 0x01136496 | 2 | _treeRotation |
@@ -106,7 +106,7 @@ Known Offsets
 | 0x00E0C3F4 | 1 | _rt2 |
 | 0x00E0C3C6 | 1 | _word_E0C3C6 |
 | 0x009DA3D4 | 1 | _9DA3D4 | #3376 |
-| 0x009CCA34 | 1 | _header |
+| 0x009CCA34 | 1 | _header | #3347 |
 | 0x009C870D | 1 | _lastPortOption |
 | 0x009C645C | 1 | _companyColours | #3379 |
 | 0x00525BB0 | 1 | _vehicleUpdate_helicopterAirportMovement |
