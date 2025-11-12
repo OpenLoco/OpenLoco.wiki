@@ -98,7 +98,7 @@ Known Offsets
 | 0x01136240 | 1 | _backupVeh0 | #3406 |
 | 0x0113623B | 1 | _vehicleMangled_113623B |
 | 0x0113621D | 1 | _headId_113621D | #3380 |
-| 0x0112C59E | 1 | _unk3Rot112C59E |
+| 0x0112C59E | 1 | _unk3Rot112C59E | #3417 |
 | 0x01136140 | 1 | _1136140 | #3380 |
 | 0x0112C59F | 1 | _createTrackRoadCommandBridge0 |
 | 0x0112C3C2 | 1 | _unk1Pos112C3C2 |
@@ -135,7 +135,7 @@ Known Offsets
 | 0x00112C786 | 1 | _lastSelectedStation |
 | 0x00E0C3E4 | 1 | _rt1 |
 | 0x00E3F0B8 | 1 | _gCurrentRotation | #3376 |
-| 0x0112C59B | 1 | _queryTrackRoadPlacementFlags |
+| 0x0112C59B | 1 | _queryTrackRoadPlacementFlags | #3417 |
 | 0x00F00138 | 1 | _F00138 |
 | 0x0112C519 | 1 | _trackRoadObjType112C519 |
 | 0x0112C518 | 1 | _pathFindUndoCount112C518 |
@@ -143,18 +143,18 @@ Known Offsets
 | 0x0112C516 | 1 | _unk1Rot112C516 |
 | 0x0112C515 | 1 | _unk1PosBaseZ112C515 |
 | 0x0112C4D4 | 1 | _unkTad112C4D4 |
-| 0x0112C3D2 | 1 | _queryTrackRoadPlacementMinWeighting |
-| 0x0112C3D0 | 1 | _queryTrackRoadPlacementMinScore |
+| 0x0112C3D2 | 1 | _queryTrackRoadPlacementMinWeighting | #3417 |
+| 0x0112C3D0 | 1 | _queryTrackRoadPlacementMinScore | #3417 |
 | 0x0112C3CC | 1 | _unk3Pos112C3CC |
 | 0x0112C3CA | 1 | _unkTad112C3CA |
 | 0x0112C3C6 | 1 | _unk2Pos112C3C6 |
 | 0x0112C398 | 1 | _pathFindTotalTrackRoadWeighting |
-| 0x0112C390 | 1 | _unk112C390 |
+| 0x0112C390 | 1 | _unk112C390 | #3417 |
 | 0x0112C38C | 1 | _createTrackRoadCommandRackRail |
 | 0x0112C388 | 1 | _createTrackRoadCommandMods |
-| 0x0112C380 | 1 | _numBuildingRequiredDestroyed112C380 |
-| 0x0112C37C | 1 | _trackRoadPlacementBridgeWeighting |
-| 0x0112C378 | 1 | _trackRoadPlacementCurrentWeighting |
+| 0x0112C380 | 1 | _numBuildingRequiredDestroyed112C380 | #3417 |
+| 0x0112C37C | 1 | _trackRoadPlacementBridgeWeighting | #3417 |
+| 0x0112C378 | 1 | _trackRoadPlacementCurrentWeighting | #3417 |
 | 0x0112C374 | 1 | _createTrackRoadCommandAiUnkFlags |
 | 0x0112C36C | 1 | _unk112C36C |
 | 0x0112C364 | 1 | _unk112C364 |
