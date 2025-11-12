@@ -156,11 +156,11 @@ Known Offsets
 | 0x0112C37C | 1 | _trackRoadPlacementBridgeWeighting | #3417 |
 | 0x0112C378 | 1 | _trackRoadPlacementCurrentWeighting | #3417 |
 | 0x0112C374 | 1 | _createTrackRoadCommandAiUnkFlags |
-| 0x0112C36C | 1 | _unk112C36C |
-| 0x0112C364 | 1 | _unk112C364 |
-| 0x0112C35C | 1 | _unk112C35C |
+| 0x0112C36C | 1 | _unk112C36C | #3420 |
+| 0x0112C364 | 1 | _unk112C364 | #3420 |
+| 0x0112C35C | 1 | _unk112C35C | #3420 |
 | 0x0112C358 | 1 | _maxTrackRoadWeightingLimit |
-| 0x0112C34C | 1 | _unk112C34C |
+| 0x0112C34C | 1 | _unk112C34C | #3420 |
 | 0x0112C30C | 1 | _vehicleUpdate_compatibleRoadStationTypes |
 | 0x0112C209 | 1 | _112C209 |
 | 0x0112C185 | 1 | _112C185 |
