@@ -63,7 +63,7 @@ Known Offsets
 | 0x0050C198 | 2 | _loadErrorMessage | #3347 |
 | 0x00F003D3 | 2 | _F003D3, _landObjectFlags |
 | 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection |
-| 0x01136496 | 2 | _treeRotation |
+| 0x01136496 | 2 | _treeRotation | #3424 |
 | 0x01136085 | 1 | _1136085 |
 | 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation |
 | 0x00112C181 | 1 | _tabObjectCounts |
