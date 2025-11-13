@@ -81,7 +81,7 @@ Known Offsets
 | 0x01136168 | 1 | _vehicleUpdate_targetZ |
 | 0x01136114 | 1 | _vehicleUpdate_var_1136114 |
 | 0x0113625E | 1 | _ghostVehiclePos |
-| 0x0113DC78 | 1 | _113DC78 |
+| 0x0113DC78 | 1 | _113DC78 | #3423 |
 | 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
 | 0x011364A0 | 1 | __11364A0 |
 | 0x0113646D | 1 | _vehicleUpdate_helicopterTargetYaw |
@@ -121,7 +121,7 @@ Known Offsets
 | 0x0050C19E | 1 | _last_tick_time | #3376 |
 | 0x0050AEAD | 1 | _isFirstTime |
 | 0x0050A018 | 1 | _mapTooltipFormatArguments |
-| 0x0050A004 | 1 | _50A004 |
+| 0x0050A004 | 1 | _50A004 | #3423 |
 | 0x00508F16 | 1 | _screenshotCountdown |
 | 0x004FE0B8 | 1 | _objectRepository |
 | 0x004F86B4 | 1 | _4F86B4 | #3382 |
