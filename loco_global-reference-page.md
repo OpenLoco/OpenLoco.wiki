@@ -39,7 +39,7 @@ Known Offsets
 | 0x009C8714 | 2 | _activeOptions | #3347 |
 | 0x009C86F8 | 2 | _zoomTicks |
 | 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved |
-| 0x00F00484 | 2 | _byte_F00484, _map |
+| 0x00F00484 | 2 | _byte_F00484, _map | #3430 |
 | 0x01136156 | 2 | _dragVehicleHead |
 | 0x00525E18 | 2 | _gameState | #3347 |
 | 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved |
@@ -69,12 +69,12 @@ Known Offsets
 | 0x00112C181 | 1 | _tabObjectCounts |
 | 0x01135FA6 | 1 | _findTrackNetworkFlags |
 | 0x011360FC | 1 | _11360FC | #3380 |
-| 0x0112C7F2 | 1 | _byte_112C7F2 |
-| 0x0112C7D2 | 1 | _industry |
+| 0x0112C7F2 | 1 | _byte_112C7F2 | #3430 |
+| 0x0112C7D2 | 1 | _industry | #3430 |
 | 0x0112C7A9 | 1 | _112C7A9 |
-| 0x0112C710 | 1 | _producedCargoTypes |
-| 0x0112C690 | 1 | _score |
-| 0x0112C68C | 1 | _filter |
+| 0x0112C710 | 1 | _producedCargoTypes | #3430 |
+| 0x0112C690 | 1 | _score | #3430
+| 0x0112C68C | 1 | _filter | #3430 |
 | 0x0112C5A1 | 1 | _createTrackRoadCommandBridge2 | #3349 |
 | 0x0112C5A0 | 1 | _createTrackRoadCommandBridge1 | #3349 |
 | 0x01135F3E | 1 | _cState | #3383 |
