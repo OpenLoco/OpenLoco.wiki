@@ -120,7 +120,7 @@ Known Offsets
 | 0x0050D148 | 1 | _50D144refCount |
 | 0x0050C19E | 1 | _last_tick_time | #3376 |
 | 0x0050AEAD | 1 | _isFirstTime |
-| 0x0050A018 | 1 | _mapTooltipFormatArguments |
+| 0x0050A018 | 1 | _mapTooltipFormatArguments | #3390 |
 | 0x0050A004 | 1 | _50A004 | #3425 |
 | 0x00508F16 | 1 | _screenshotCountdown |
 | 0x004FE0B8 | 1 | _objectRepository |
