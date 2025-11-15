@@ -47,7 +47,7 @@ Known Offsets
 | 0x00E0C3C9 | 2 | _industryLastPlacedId |
 | 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
 | 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent |
-| 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks |
+| 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks | #3438 |
 | 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId |
 | 0x011364F0 | 2 | _trackTypesForTab | #3378 |
 | 0x011364EC | 2 | _numTrackTypeTabs | #3378 |
@@ -65,7 +65,7 @@ Known Offsets
 | 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection |
 | 0x01136496 | 2 | _treeRotation | #3424 |
 | 0x01136085 | 1 | _1136085 |
-| 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation |
+| 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation | #3438 |
 | 0x00112C181 | 1 | _tabObjectCounts | #3437 |
 | 0x01135FA6 | 1 | _findTrackNetworkFlags |
 | 0x011360FC | 1 | _11360FC | #3380 |
@@ -78,15 +78,15 @@ Known Offsets
 | 0x0112C5A1 | 1 | _createTrackRoadCommandBridge2 | #3349 |
 | 0x0112C5A0 | 1 | _createTrackRoadCommandBridge1 | #3349 |
 | 0x01135F3E | 1 | _cState | #3383 |
-| 0x01136168 | 1 | _vehicleUpdate_targetZ |
+| 0x01136168 | 1 | _vehicleUpdate_targetZ | #3438 |
 | 0x01136114 | 1 | _vehicleUpdate_var_1136114 |
 | 0x0113625E | 1 | _ghostVehiclePos |
 | 0x0113DC78 | 1 | _113DC78 | #3425 |
 | 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
 | 0x011364A0 | 1 | __11364A0 |
-| 0x0113646D | 1 | _vehicleUpdate_helicopterTargetYaw |
+| 0x0113646D | 1 | _vehicleUpdate_helicopterTargetYaw | #3438 |
 | 0x0113646C | 1 | _vehicleUpdate_initialStatus |
-| 0x01136458 | 1 | _1136458 |
+| 0x01136458 | 1 | _1136458 | #3438 |
 | 0x0113626A | 1 | _availableVehicles | #3378 |
 | 0x01136268 | 1 | _numAvailableVehicles | #3378 |
 | 0x01136258 | 1 | _backupZ | #3406 |
@@ -109,7 +109,7 @@ Known Offsets
 | 0x009CCA34 | 1 | _header | #3347 |
 | 0x009C870D | 1 | _lastPortOption |
 | 0x009C645C | 1 | _companyColours | #3379 |
-| 0x00525BB0 | 1 | _vehicleUpdate_helicopterAirportMovement |
+| 0x00525BB0 | 1 | _vehicleUpdate_helicopterAirportMovement | #3438 |
 | 0x00523508 | 1 | _523508 | #3376 |
 | 0x005233B6 | 1 | _currentModalType | #3376 |
 | 0x0052334E | 1 | _thousandthTickCounter | #3376 |
