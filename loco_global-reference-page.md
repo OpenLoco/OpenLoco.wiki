@@ -66,7 +66,7 @@ Known Offsets
 | 0x01136496 | 2 | _treeRotation | #3424 |
 | 0x01136085 | 1 | _1136085 |
 | 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation |
-| 0x00112C181 | 1 | _tabObjectCounts |
+| 0x00112C181 | 1 | _tabObjectCounts | #3437 |
 | 0x01135FA6 | 1 | _findTrackNetworkFlags |
 | 0x011360FC | 1 | _11360FC | #3380 |
 | 0x0112C7F2 | 1 | _byte_112C7F2 | #3430 |
@@ -103,8 +103,8 @@ Known Offsets
 | 0x0112C59F | 1 | _createTrackRoadCommandBridge0 | #3349 |
 | 0x0112C3C2 | 1 | _unk1Pos112C3C2 |
 | 0x0112C59C | 1 | _unk3PosBaseZ112C59C |
-| 0x00E0C3F4 | 1 | _rt2 |
-| 0x00E0C3C6 | 1 | _word_E0C3C6 |
+| 0x00E0C3F4 | 1 | _rt2 | #3437 |
+| 0x00E0C3C6 | 1 | _word_E0C3C6 | #3437 |
 | 0x009DA3D4 | 1 | _9DA3D4 | #3376 |
 | 0x009CCA34 | 1 | _header | #3347 |
 | 0x009C870D | 1 | _lastPortOption |
@@ -119,10 +119,10 @@ Known Offsets
 | 0x0050D514 | 1 | _unk_50D514 | #3388 |
 | 0x0050D148 | 1 | _50D144refCount |
 | 0x0050C19E | 1 | _last_tick_time | #3376 |
-| 0x0050AEAD | 1 | _isFirstTime |
+| 0x0050AEAD | 1 | _isFirstTime | #3437 |
 | 0x0050A018 | 1 | _mapTooltipFormatArguments | #3390 |
 | 0x0050A004 | 1 | _50A004 | #3425 |
-| 0x00508F16 | 1 | _screenshotCountdown |
+| 0x00508F16 | 1 | _screenshotCountdown | #3437 |
 | 0x004FE0B8 | 1 | _objectRepository |
 | 0x004F86B4 | 1 | _4F86B4 | #3382 |
 | 0x004F7B5C | 1 | _4F7B5C | #3382 |
@@ -132,8 +132,8 @@ Known Offsets
 | 0x00113608A | 1 | _113608A | #3383 |
 | 0x001135F80 | 1 | _1135F90 | #3383 |
 | 0x001135F7C | 1 | _1135F7C | #3383 |
-| 0x00112C786 | 1 | _lastSelectedStation |
-| 0x00E0C3E4 | 1 | _rt1 |
+| 0x00112C786 | 1 | _lastSelectedStation | #3437 |
+| 0x00E0C3E4 | 1 | _rt1 | #3437 |
 | 0x00E3F0B8 | 1 | _gCurrentRotation | #3376 |
 | 0x0112C59B | 1 | _queryTrackRoadPlacementFlags | #3417 |
 | 0x00F00138 | 1 | _F00138 |
@@ -163,7 +163,7 @@ Known Offsets
 | 0x0112C34C | 1 | _unk112C34C | #3420 |
 | 0x0112C30C | 1 | _vehicleUpdate_compatibleRoadStationTypes |
 | 0x0112C209 | 1 | _112C209 |
-| 0x0112C185 | 1 | _112C185 |
+| 0x0112C185 | 1 | _112C185 | #3437 |
 | 0x00F00166 | 1 | _constructAtElementPositionFlags |
 | 0x00F0015C | 1 | _F0015C |
 | 0x0113E21C | 1 | _totalPhysicalMemory | #3377 |
