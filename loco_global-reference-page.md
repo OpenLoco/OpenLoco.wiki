@@ -35,7 +35,7 @@ Known Offsets
 | 0x0112C2E9 | 3 | _alternateTrackObjectId |
 | 0x01136118 | 3 | _vehicleUpdate_head |
 | 0x01136128 | 3 | _vehicleUpdate_backBogie |
-| 0x0050A006 | 3 | _availableObjects |
+| 0x0050A006 | 3 | _availableObjects | #3445 |
 | 0x009C8714 | 2 | _activeOptions | #3347 |
 | 0x009C86F8 | 2 | _zoomTicks |
 | 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved |
