@@ -85,7 +85,7 @@ Known Offsets
 | 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
 | 0x011364A0 | 1 | __11364A0 |
 | 0x0113646D | 1 | _vehicleUpdate_helicopterTargetYaw | #3438 |
-| 0x0113646C | 1 | _vehicleUpdate_initialStatus |
+| 0x0113646C | 1 | _vehicleUpdate_initialStatus | #3443 |
 | 0x01136458 | 1 | _1136458 | #3438 |
 | 0x0113626A | 1 | _availableVehicles | #3378 |
 | 0x01136268 | 1 | _numAvailableVehicles | #3378 |
@@ -161,7 +161,7 @@ Known Offsets
 | 0x0112C35C | 1 | _unk112C35C | #3420 |
 | 0x0112C358 | 1 | _maxTrackRoadWeightingLimit |
 | 0x0112C34C | 1 | _unk112C34C | #3420 |
-| 0x0112C30C | 1 | _vehicleUpdate_compatibleRoadStationTypes |
+| 0x0112C30C | 1 | _vehicleUpdate_compatibleRoadStationTypes | #3443 |
 | 0x0112C209 | 1 | _112C209 | #3439 |
 | 0x0112C185 | 1 | _112C185 | #3437 |
 | 0x00F00166 | 1 | _constructAtElementPositionFlags |
