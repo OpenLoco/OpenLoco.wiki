@@ -19,7 +19,7 @@ Known Offsets
 | 0x0112C734 | 5 | _lastConstructedAdjoiningStationId |
 | 0x01136074 | 4 | _byte_1136074 | #3407 |
 | 0x0112C730 | 4 | _lastPlacedTrackStationId |
-| 0x0112C1C5 | 4 | _112C1C5, _objectSelectionMeta |
+| 0x0112C1C5 | 4 | _objectSelectionMeta | 
 | 0x01136075 | 4 | _byte_1136075 | #3407 |
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
 | 0x0112C826 | 3 | _commonFormatArgs | #3390 |
@@ -123,7 +123,7 @@ Known Offsets
 | 0x0050A018 | 1 | _mapTooltipFormatArguments | #3390 |
 | 0x0050A004 | 1 | _50A004 | #3425 |
 | 0x00508F16 | 1 | _screenshotCountdown | #3437 |
-| 0x004FE0B8 | 1 | _objectRepository |
+| 0x004FE0B8 | 1 | _objectRepository | #3439 |
 | 0x004F86B4 | 1 | _4F86B4 | #3382 |
 | 0x004F7B5C | 1 | _4F7B5C | #3382 |
 | 0x004F720C | 1 | _4F720C | #3382 |
@@ -162,7 +162,7 @@ Known Offsets
 | 0x0112C358 | 1 | _maxTrackRoadWeightingLimit |
 | 0x0112C34C | 1 | _unk112C34C | #3420 |
 | 0x0112C30C | 1 | _vehicleUpdate_compatibleRoadStationTypes |
-| 0x0112C209 | 1 | _112C209 |
+| 0x0112C209 | 1 | _112C209 | #3439 |
 | 0x0112C185 | 1 | _112C185 | #3437 |
 | 0x00F00166 | 1 | _constructAtElementPositionFlags |
 | 0x00F0015C | 1 | _F0015C |
