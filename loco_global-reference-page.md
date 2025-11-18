@@ -12,13 +12,13 @@ Known Offsets
 | ------- | ----- | ----- | --- |
 | 0x01136073 | 6 | _byte_1136073 | #3407 |
 | 0x01135F52 | 5 | _1135F52 | #3383 |
-| 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos |
+| 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos | #3446 |
 | 0x0113612C | 5 | _vehicleUpdate_var_113612C |
 | 0x0113642A | 5 | _113642A, _lastCreatedVehicleId |
 | 0x0050D144 | 5 | _50D144, _inUseobjectSelection, _objectSelection |
-| 0x0112C734 | 5 | _lastConstructedAdjoiningStationId |
+| 0x0112C734 | 5 | _lastConstructedAdjoiningStationId | #3446 |
 | 0x01136074 | 4 | _byte_1136074 | #3407 |
-| 0x0112C730 | 4 | _lastPlacedTrackStationId |
+| 0x0112C730 | 4 | _lastPlacedTrackStationId | #3446 |
 | 0x0112C1C5 | 4 | _objectSelectionMeta | 
 | 0x01136075 | 4 | _byte_1136075 | #3407 |
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
@@ -48,12 +48,12 @@ Known Offsets
 | 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
 | 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent |
 | 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks | #3438 |
-| 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId |
+| 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId | #3446 |
 | 0x011364F0 | 2 | _trackTypesForTab | #3378 |
 | 0x011364EC | 2 | _numTrackTypeTabs | #3378 |
 | 0x01136470 | 2 | _lastPlacedWall |
 | 0x004F865C | 2 | _vehicle_arr_4F865C | #3381 |
-| 0x0112C744 | 2 | _lastPlacedAirportStationId |
+| 0x0112C744 | 2 | _lastPlacedAirportStationId | #3446 |
 | 0x0050D161 | 2 | _isPartialLoaded |
 | 0x00508F10 | 2 | __508F10, _flags | #3376 |
 | 0x01136120 | 2 | _vehicleUpdate_2 |
