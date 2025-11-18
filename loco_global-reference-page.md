@@ -14,7 +14,7 @@ Known Offsets
 | 0x01135F52 | 5 | _1135F52 | #3383 |
 | 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos | #3446 |
 | 0x0113612C | 5 | _vehicleUpdate_var_113612C |
-| 0x0113642A | 5 | _113642A, _lastCreatedVehicleId |
+| 0x0113642A | 5 | _113642A, _lastCreatedVehicleId | #3448 |
 | 0x0050D144 | 5 | _50D144, _inUseobjectSelection, _objectSelection |
 | 0x0112C734 | 5 | _lastConstructedAdjoiningStationId | #3446 |
 | 0x01136074 | 4 | _byte_1136074 | #3407 |
@@ -24,8 +24,8 @@ Known Offsets
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
 | 0x0112C826 | 3 | _commonFormatArgs | #3390 |
 | 0x00522095 | 3 | _byte_522095 |
-| 0x00F24948 | 3 | _constructionArrowDirection |
-| 0x00F24942 | 3 | _constructionArrowLocation, _constructionArrowPos |
+| 0x00F24948 | 3 | _constructionArrowDirection | #3448 |
+| 0x00F24942 | 3 | _constructionArrowLocation, _constructionArrowPos | #3448 |
 | 0x00F252A4 | 3 | _hoveredStationId |
 | 0x01136072 | 3 | _byte_1136072 | #3407 |
 | 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick | #3376 |
@@ -44,14 +44,14 @@ Known Offsets
 | 0x00525E18 | 2 | _gameState | #3347 |
 | 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved |
 | 0x0113614E | 2 | _dragCarComponent |
-| 0x00E0C3C9 | 2 | _industryLastPlacedId |
+| 0x00E0C3C9 | 2 | _industryLastPlacedId | #3448 |
 | 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
 | 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent |
 | 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks | #3438 |
 | 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId | #3446 |
 | 0x011364F0 | 2 | _trackTypesForTab | #3378 |
 | 0x011364EC | 2 | _numTrackTypeTabs | #3378 |
-| 0x01136470 | 2 | _lastPlacedWall |
+| 0x01136470 | 2 | _lastPlacedWall | #3448 |
 | 0x004F865C | 2 | _vehicle_arr_4F865C | #3381 |
 | 0x0112C744 | 2 | _lastPlacedAirportStationId | #3446 |
 | 0x0050D161 | 2 | _isPartialLoaded |
@@ -71,7 +71,7 @@ Known Offsets
 | 0x011360FC | 1 | _11360FC | #3380 |
 | 0x0112C7F2 | 1 | _byte_112C7F2 | #3430 |
 | 0x0112C7D2 | 1 | _industry | #3430 |
-| 0x0112C7A9 | 1 | _112C7A9 |
+| 0x0112C7A9 | 1 | _112C7A9 | #3448 |
 | 0x0112C710 | 1 | _producedCargoTypes | #3430 |
 | 0x0112C690 | 1 | _score | #3430
 | 0x0112C68C | 1 | _filter | #3430 |
