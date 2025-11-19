@@ -23,10 +23,10 @@ Known Offsets
 | 0x01136075 | 4 | _byte_1136075 | #3407 |
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
 | 0x0112C826 | 3 | _commonFormatArgs | #3390 |
-| 0x00522095 | 3 | _byte_522095 |
+| 0x00522095 | 3 | _byte_522095 | #3451 |
 | 0x00F24948 | 3 | _constructionArrowDirection | #3448 |
 | 0x00F24942 | 3 | _constructionArrowLocation, _constructionArrowPos | #3448 |
-| 0x00F252A4 | 3 | _hoveredStationId |
+| 0x00F252A4 | 3 | _hoveredStationId | #3451 |
 | 0x01136072 | 3 | _byte_1136072 | #3407 |
 | 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick | #3376 |
 | 0x009C870C | 3 | _lastTownOption |
@@ -58,7 +58,7 @@ Known Offsets
 | 0x00508F10 | 2 | __508F10, _flags | #3376 |
 | 0x01136120 | 2 | _vehicleUpdate_2 |
 | 0x01136264 | 2 | _1136264, _ghostAirportNode |
-| 0x0050BF68 | 2 | _50BF68, _byte_50BF68 |
+| 0x0050BF68 | 2 | _50BF68, _byte_50BF68 | #3451 |
 | 0x0050C197 | 2 | _loadErrorCode |
 | 0x0050C198 | 2 | _loadErrorMessage |
 | 0x00F003D3 | 2 | _F003D3, _landObjectFlags |
