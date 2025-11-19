@@ -15,11 +15,11 @@ Known Offsets
 | 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos | #3446 |
 | 0x0113612C | 5 | _vehicleUpdate_var_113612C |
 | 0x0113642A | 5 | _113642A, _lastCreatedVehicleId | #3448 |
-| 0x0050D144 | 5 | _50D144, _inUseobjectSelection, _objectSelection |
+| 0x0050D144 | 5 | _50D144, _inUseobjectSelection, _objectSelection | #3452 |
 | 0x0112C734 | 5 | _lastConstructedAdjoiningStationId | #3446 |
 | 0x01136074 | 4 | _byte_1136074 | #3407 |
 | 0x0112C730 | 4 | _lastPlacedTrackStationId | #3446 |
-| 0x0112C1C5 | 4 | _objectSelectionMeta | 
+| 0x0112C1C5 | 4 | _objectSelectionMeta | #3452 |
 | 0x01136075 | 4 | _byte_1136075 | #3407 |
 | 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
 | 0x0112C826 | 3 | _commonFormatArgs | #3390 |
@@ -83,7 +83,7 @@ Known Offsets
 | 0x0113625E | 1 | _ghostVehiclePos |
 | 0x0113DC78 | 1 | _113DC78 | #3425 |
 | 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
-| 0x011364A0 | 1 | __11364A0 |
+| 0x011364A0 | 1 | __11364A0 | #3452 |
 | 0x0113646D | 1 | _vehicleUpdate_helicopterTargetYaw | #3438 |
 | 0x0113646C | 1 | _vehicleUpdate_initialStatus | #3443 |
 | 0x01136458 | 1 | _1136458 | #3438 |
@@ -117,7 +117,7 @@ Known Offsets
 | 0x00522093 | 1 | _ghostRemovalTrackObjectId | #3383 |
 | 0x0050D5AC | 1 | _50D5AC | #3388 |
 | 0x0050D514 | 1 | _unk_50D514 | #3388 |
-| 0x0050D148 | 1 | _50D144refCount |
+| 0x0050D148 | 1 | _50D144refCount | #3452 |
 | 0x0050C19E | 1 | _last_tick_time | #3376 |
 | 0x0050AEAD | 1 | _isFirstTime | #3437 |
 | 0x0050A018 | 1 | _mapTooltipFormatArguments | #3390 |
