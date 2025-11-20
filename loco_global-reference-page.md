@@ -57,12 +57,12 @@ Known Offsets
 | 0x0050D161 | 2 | _isPartialLoaded |
 | 0x00508F10 | 2 | __508F10, _flags | #3376 |
 | 0x01136120 | 2 | _vehicleUpdate_2 |
-| 0x01136264 | 2 | _1136264, _ghostAirportNode |
+| 0x01136264 | 2 | _1136264, _ghostAirportNode | #3460 |
 | 0x0050BF68 | 2 | _50BF68, _byte_50BF68 | #3451 |
 | 0x0050C197 | 2 | _loadErrorCode |
 | 0x0050C198 | 2 | _loadErrorMessage |
 | 0x00F003D3 | 2 | _F003D3, _landObjectFlags |
-| 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection |
+| 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection | #3460 |
 | 0x01136496 | 2 | _treeRotation | #3424 |
 | 0x01136085 | 1 | _1136085 |
 | 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation | #3438 |
@@ -80,7 +80,7 @@ Known Offsets
 | 0x01135F3E | 1 | _cState | #3383 |
 | 0x01136168 | 1 | _vehicleUpdate_targetZ | #3438 |
 | 0x01136114 | 1 | _vehicleUpdate_var_1136114 |
-| 0x0113625E | 1 | _ghostVehiclePos |
+| 0x0113625E | 1 | _ghostVehiclePos | #3460 |
 | 0x0113DC78 | 1 | _113DC78 | #3425 |
 | 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
 | 0x011364A0 | 1 | __11364A0 | #3452 |
