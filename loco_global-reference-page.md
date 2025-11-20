@@ -32,7 +32,7 @@ Known Offsets
 | 0x009C870C | 3 | _lastTownOption | #3457 |
 | 0x01136124 | 3 | _vehicleUpdate_frontBogie |
 | 0x00508F09 | 3 | _suppressErrorSound | #3453 |
-| 0x0112C2E9 | 3 | _alternateTrackObjectId |
+| 0x0112C2E9 | 3 | _alternateTrackObjectId | #3461 |
 | 0x01136118 | 3 | _vehicleUpdate_head |
 | 0x01136128 | 3 | _vehicleUpdate_backBogie |
 | 0x0050A006 | 3 | _availableObjects | #3445 |
