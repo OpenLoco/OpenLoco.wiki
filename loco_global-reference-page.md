@@ -46,7 +46,7 @@ Known Offsets
 | 0x0113614E | 2 | _dragCarComponent | #3459 |
 | 0x00E0C3C9 | 2 | _industryLastPlacedId | #3448 |
 | 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
-| 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent |
+| 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent | #3463 |
 | 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks | #3438 |
 | 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId | #3446 |
 | 0x011364F0 | 2 | _trackTypesForTab | #3378 |
@@ -79,7 +79,7 @@ Known Offsets
 | 0x0112C5A0 | 1 | _createTrackRoadCommandBridge1 | #3349 |
 | 0x01135F3E | 1 | _cState | #3383 |
 | 0x01136168 | 1 | _vehicleUpdate_targetZ | #3438 |
-| 0x01136114 | 1 | _vehicleUpdate_var_1136114 |
+| 0x01136114 | 1 | _vehicleUpdate_var_1136114 | #3463 |
 | 0x0113625E | 1 | _ghostVehiclePos | #3460 |
 | 0x0113DC78 | 1 | _113DC78 | #3425 |
 | 0x011364E8 | 1 | _buildTargetVehicle | #3378 |
