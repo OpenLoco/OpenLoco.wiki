@@ -40,10 +40,10 @@ Known Offsets
 | 0x009C86F8 | 2 | _zoomTicks | #3457 |
 | 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved |
 | 0x00F00484 | 2 | _byte_F00484, _map | #3430 |
-| 0x01136156 | 2 | _dragVehicleHead |
+| 0x01136156 | 2 | _dragVehicleHead | #3459 |
 | 0x00525E18 | 2 | _gameState | #3347 |
 | 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved |
-| 0x0113614E | 2 | _dragCarComponent |
+| 0x0113614E | 2 | _dragCarComponent | #3459 |
 | 0x00E0C3C9 | 2 | _industryLastPlacedId | #3448 |
 | 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
 | 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent |
