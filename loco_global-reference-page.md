@@ -29,7 +29,7 @@ Known Offsets
 | 0x00F252A4 | 3 | _hoveredStationId | #3451 |
 | 0x01136072 | 3 | _byte_1136072 | #3407 |
 | 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick | #3376 |
-| 0x009C870C | 3 | _lastTownOption |
+| 0x009C870C | 3 | _lastTownOption | #3457 |
 | 0x01136124 | 3 | _vehicleUpdate_frontBogie |
 | 0x00508F09 | 3 | _suppressErrorSound | #3453 |
 | 0x0112C2E9 | 3 | _alternateTrackObjectId |
@@ -37,7 +37,7 @@ Known Offsets
 | 0x01136128 | 3 | _vehicleUpdate_backBogie |
 | 0x0050A006 | 3 | _availableObjects | #3445 |
 | 0x009C8714 | 2 | _activeOptions | #3347 |
-| 0x009C86F8 | 2 | _zoomTicks |
+| 0x009C86F8 | 2 | _zoomTicks | #3457 |
 | 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved |
 | 0x00F00484 | 2 | _byte_F00484, _map | #3430 |
 | 0x01136156 | 2 | _dragVehicleHead |
@@ -107,7 +107,7 @@ Known Offsets
 | 0x00E0C3C6 | 1 | _word_E0C3C6 | #3437 |
 | 0x009DA3D4 | 1 | _9DA3D4 | #3376 |
 | 0x009CCA34 | 1 | _header | #3347 |
-| 0x009C870D | 1 | _lastPortOption |
+| 0x009C870D | 1 | _lastPortOption | #3457 |
 | 0x009C645C | 1 | _companyColours | #3379 |
 | 0x00525BB0 | 1 | _vehicleUpdate_helicopterAirportMovement | #3438 |
 | 0x00523508 | 1 | _523508 | #3376 |
