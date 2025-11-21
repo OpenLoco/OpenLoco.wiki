@@ -136,7 +136,7 @@ Known Offsets
 | 0x00E0C3E4 | 1 | _rt1 | #3437 |
 | 0x00E3F0B8 | 1 | _gCurrentRotation | #3376 |
 | 0x0112C59B | 1 | _queryTrackRoadPlacementFlags | #3417 |
-| 0x00F00138 | 1 | _F00138 |
+| 0x00F00138 | 1 | _F00138 | #3465 |
 | 0x0112C519 | 1 | _trackRoadObjType112C519 | #3349 |
 | 0x0112C518 | 1 | _pathFindUndoCount112C518 |
 | 0x0112C517 | 1 | _unk2PosBaseZ112C517 |
@@ -164,6 +164,6 @@ Known Offsets
 | 0x0112C30C | 1 | _vehicleUpdate_compatibleRoadStationTypes | #3443 |
 | 0x0112C209 | 1 | _112C209 | #3439 |
 | 0x0112C185 | 1 | _112C185 | #3437 |
-| 0x00F00166 | 1 | _constructAtElementPositionFlags |
-| 0x00F0015C | 1 | _F0015C |
+| 0x00F00166 | 1 | _constructAtElementPositionFlags | #3465 |
+| 0x00F0015C | 1 | _F0015C | #3465 |
 | 0x0113E21C | 1 | _totalPhysicalMemory | #3377 |
