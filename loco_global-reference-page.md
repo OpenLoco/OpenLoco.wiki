@@ -30,19 +30,19 @@ Known Offsets
 | 0x01136072 | 3 | _byte_1136072 | #3407 |
 | 0x0050C19C | 3 | _time_since_last_tick, _timeSinceLastTick | #3376 |
 | 0x009C870C | 3 | _lastTownOption | #3457 |
-| 0x01136124 | 3 | _vehicleUpdate_frontBogie |
+| 0x01136124 | 3 | _vehicleUpdate_frontBogie | #3464 |
 | 0x00508F09 | 3 | _suppressErrorSound | #3453 |
 | 0x0112C2E9 | 3 | _alternateTrackObjectId | #3461 |
 | 0x01136118 | 3 | _vehicleUpdate_head |
-| 0x01136128 | 3 | _vehicleUpdate_backBogie |
+| 0x01136128 | 3 | _vehicleUpdate_backBogie | #3464 |
 | 0x0050A006 | 3 | _availableObjects | #3445 |
 | 0x009C8714 | 2 | _activeOptions | #3347 |
 | 0x009C86F8 | 2 | _zoomTicks | #3457 |
-| 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved |
+| 0x01136237 | 2 | _vehicleUpdate_frontBogieHasMoved | #3464 |
 | 0x00F00484 | 2 | _byte_F00484, _map | #3430 |
 | 0x01136156 | 2 | _dragVehicleHead | #3459 |
 | 0x00525E18 | 2 | _gameState | #3347 |
-| 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved |
+| 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved | #3464 |
 | 0x0113614E | 2 | _dragCarComponent | #3459 |
 | 0x00E0C3C9 | 2 | _industryLastPlacedId | #3448 |
 | 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
