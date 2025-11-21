@@ -55,7 +55,6 @@ Known Offsets
 | 0x004F865C | 2 | _vehicle_arr_4F865C | #3381 |
 | 0x0112C744 | 2 | _lastPlacedAirportStationId | #3446 |
 | 0x0050D161 | 2 | _isPartialLoaded |
-| 0x00508F10 | 2 | __508F10, _flags | #3376 |
 | 0x01136120 | 2 | _vehicleUpdate_2 |
 | 0x01136264 | 2 | _1136264, _ghostAirportNode | #3460 |
 | 0x0050BF68 | 2 | _50BF68, _byte_50BF68 | #3451 |
@@ -123,6 +122,7 @@ Known Offsets
 | 0x0050A018 | 1 | _mapTooltipFormatArguments | #3390 |
 | 0x0050A004 | 1 | _50A004 | #3425 |
 | 0x00508F16 | 1 | _screenshotCountdown | #3437 |
+| 0x00508F10 | 1 | _flags |
 | 0x004FE0B8 | 1 | _objectRepository | #3439 |
 | 0x004F86B4 | 1 | _4F86B4 | #3382 |
 | 0x004F7B5C | 1 | _4F7B5C | #3382 |
