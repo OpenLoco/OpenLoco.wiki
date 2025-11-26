@@ -13,7 +13,7 @@ Known Offsets
 | 0x01136073 | 6 | _byte_1136073 | #3407 |
 | 0x01135F52 | 5 | _1135F52 | #3383 |
 | 0x0112C792 | 5 | _lastConstructedAdjoiningStationCentrePos | #3446 |
-| 0x0113612C | 5 | _vehicleUpdate_var_113612C |
+| 0x0113612C | 5 | _vehicleUpdate_var_113612C | #3487 |
 | 0x0113642A | 5 | _113642A, _lastCreatedVehicleId | #3448 |
 | 0x0050D144 | 5 | _50D144, _inUseobjectSelection, _objectSelection | #3452 |
 | 0x0112C734 | 5 | _lastConstructedAdjoiningStationId | #3446 |
@@ -21,7 +21,7 @@ Known Offsets
 | 0x0112C730 | 4 | _lastPlacedTrackStationId | #3446 |
 | 0x0112C1C5 | 4 | _objectSelectionMeta | #3452 |
 | 0x01136075 | 4 | _byte_1136075 | #3407 |
-| 0x01136130 | 4 | _vehicleUpdate_var_1136130 |
+| 0x01136130 | 4 | _vehicleUpdate_var_1136130 | #3487 |
 | 0x0112C826 | 3 | _commonFormatArgs | #3390 |
 | 0x00522095 | 3 | _byte_522095 | #3451 |
 | 0x00F24948 | 3 | _constructionArrowDirection | #3448 |
