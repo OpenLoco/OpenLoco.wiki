@@ -33,7 +33,7 @@ Known Offsets
 | 0x01136124 | 3 | _vehicleUpdate_frontBogie | #3464 |
 | 0x00508F09 | 3 | _suppressErrorSound | #3453 |
 | 0x0112C2E9 | 3 | _alternateTrackObjectId | #3461 |
-| 0x01136118 | 3 | _vehicleUpdate_head |
+| 0x01136118 | 3 | _vehicleUpdate_head | #3468 |
 | 0x01136128 | 3 | _vehicleUpdate_backBogie | #3464 |
 | 0x0050A006 | 3 | _availableObjects | #3445 |
 | 0x009C8714 | 2 | _activeOptions | #3347 |
@@ -55,7 +55,7 @@ Known Offsets
 | 0x004F865C | 2 | _vehicle_arr_4F865C | #3381 |
 | 0x0112C744 | 2 | _lastPlacedAirportStationId | #3446 |
 | 0x0050D161 | 2 | _isPartialLoaded | #3488 |
-| 0x01136120 | 2 | _vehicleUpdate_2 |
+| 0x01136120 | 2 | _vehicleUpdate_2 | #3468 |
 | 0x01136264 | 2 | _1136264, _ghostAirportNode | #3460 |
 | 0x0050BF68 | 2 | _50BF68, _byte_50BF68 | #3451 |
 | 0x0050C197 | 2 | _loadErrorCode |
@@ -89,7 +89,7 @@ Known Offsets
 | 0x0113626A | 1 | _availableVehicles | #3378 |
 | 0x01136268 | 1 | _numAvailableVehicles | #3378 |
 | 0x01136258 | 1 | _backupZ | #3406 |
-| 0x0113611C | 1 | _vehicleUpdate_1 |
+| 0x0113611C | 1 | _vehicleUpdate_1 | #3468 |
 | 0x01136254 | 1 | _backupY | #3406 |
 | 0x01136250 | 1 | _backupX | #3406 |
 | 0x0113624C | 1 | _backup2C | #3406 |
