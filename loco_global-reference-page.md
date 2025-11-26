@@ -54,13 +54,13 @@ Known Offsets
 | 0x01136470 | 2 | _lastPlacedWall | #3448 |
 | 0x004F865C | 2 | _vehicle_arr_4F865C | #3381 |
 | 0x0112C744 | 2 | _lastPlacedAirportStationId | #3446 |
-| 0x0050D161 | 2 | _isPartialLoaded |
+| 0x0050D161 | 2 | _isPartialLoaded | #3488 |
 | 0x01136120 | 2 | _vehicleUpdate_2 |
 | 0x01136264 | 2 | _1136264, _ghostAirportNode | #3460 |
 | 0x0050BF68 | 2 | _50BF68, _byte_50BF68 | #3451 |
 | 0x0050C197 | 2 | _loadErrorCode |
 | 0x0050C198 | 2 | _loadErrorMessage |
-| 0x00F003D3 | 2 | _F003D3, _landObjectFlags |
+| 0x00F003D3 | 2 | _F003D3, _landObjectFlags | #3488 |
 | 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection | #3460 |
 | 0x01136496 | 2 | _treeRotation | #3424 |
 | 0x01136085 | 1 | _1136085 | #3485 |
