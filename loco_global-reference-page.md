@@ -63,10 +63,10 @@ Known Offsets
 | 0x00F003D3 | 2 | _F003D3, _landObjectFlags |
 | 0x0113625A | 2 | _ghostAirportStationId, _ghostLandTrackAndDirection | #3460 |
 | 0x01136496 | 2 | _treeRotation | #3424 |
-| 0x01136085 | 1 | _1136085 |
+| 0x01136085 | 1 | _1136085 | #3485 |
 | 0x011360D0 | 1 | _vehicleUpdate_manhattanDistanceToStation | #3438 |
 | 0x00112C181 | 1 | _tabObjectCounts | #3437 |
-| 0x01135FA6 | 1 | _findTrackNetworkFlags |
+| 0x01135FA6 | 1 | _findTrackNetworkFlags | #3485 |
 | 0x011360FC | 1 | _11360FC | #3380 |
 | 0x0112C7F2 | 1 | _byte_112C7F2 | #3430 |
 | 0x0112C7D2 | 1 | _industry | #3430 |
