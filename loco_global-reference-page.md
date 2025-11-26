@@ -45,7 +45,7 @@ Known Offsets
 | 0x01136238 | 2 | _vehicleUpdate_backBogieHasMoved | #3464 |
 | 0x0113614E | 2 | _dragCarComponent | #3459 |
 | 0x00E0C3C9 | 2 | _industryLastPlacedId | #3448 |
-| 0x01136134 | 2 | _vehicleUpdate_var_1136134 |
+| 0x01136134 | 2 | _vehicleUpdate_var_1136134 | #3469 |
 | 0x0113610E | 2 | _vehicleUpdate_collisionCarComponent | #3463 |
 | 0x005220BC | 2 | _vehicleManagerIgnoreSignalFlagsMasks | #3438 |
 | 0x0112C748 | 2 | _lastPlacedDockStationId, _lastPlacedPortStationId | #3446 |
