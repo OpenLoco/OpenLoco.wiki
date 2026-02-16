@@ -17,6 +17,7 @@ Issue(s)                                                | Description
 [#1664](https://github.com/OpenLoco/OpenLoco/issues/1664) | Allow modifying scenario options in-game (cheat menu).
 [#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Add cheat to instantly win any scenario/challenge.
 [#2151](https://github.com/OpenLoco/OpenLoco/issues/2151) | Add a cheat to disable the loading penalty at stations when vehicle length exceeds station length.
+[#3270](https://github.com/OpenLoco/OpenLoco/pull/3270)   | Routes planned by AI companies can now be made visible via a checkbox in the rendering options tab.
 
 ## Gameplay
 Issue(s)                                                | Description
@@ -25,7 +26,10 @@ Issue(s)                                                | Description
 |                                                       | Towns can now always be renamed (As seen in OpenTTD).
 [#122](https://github.com/OpenLoco/OpenLoco/issues/122) | Allow vehicles to be cloned from the vehicle window.
 [#126](https://github.com/OpenLoco/OpenLoco/issues/126), [#358](https://github.com/OpenLoco/OpenLoco/issues/358) | Station size limitations ("Station too spread out!") can now be disabled (though still max 80 tiles per station).
-[#163](https://github.com/OpenLoco/OpenLoco/issues/163) | Remove terraforming limits outside of scenario editor.
+[#523](https://github.com/OpenLoco/OpenLoco/issues/127) | Enable use of the mountain tool outside of the scenario editor.
+[#163](https://github.com/OpenLoco/OpenLoco/pull/163)   | Remove terraforming limits outside of scenario editor.
+[#163](https://github.com/OpenLoco/OpenLoco/pull/163)   | Enable placing forests outside of scenario editor.
+[#163](https://github.com/OpenLoco/OpenLoco/pull/163), [#3473](https://github.com/OpenLoco/OpenLoco/issues/3473) | Enable placing/removing walls and fences outside of scenario editor.
 [#523](https://github.com/OpenLoco/OpenLoco/issues/523) | Holding the construction window's build or remove button will keep repeating the action.
 [#690](https://github.com/OpenLoco/OpenLoco/issues/690) | Automatically save the game at regular intervals.
 [#760](https://github.com/OpenLoco/OpenLoco/issues/760) | Allow following a vehicle on the main viewport.
@@ -43,6 +47,7 @@ Issue(s)                                                | Description
 [#3073](https://github.com/OpenLoco/OpenLoco/pull/3073)   | Track/road/station construction can now be done by dragging the construction marker.
 [#3080](https://github.com/OpenLoco/OpenLoco/issues/3080) | The station window can now list vehicles stopping at the station by vehicle type.
 [#3087](https://github.com/OpenLoco/OpenLoco/pull/3087)   | Allow replacing existing station elements directly in the station construction tool.
+[#3323](https://github.com/OpenLoco/OpenLoco/pull/3323)   | Refitting a vehicle or removing components from it now asks for confirmation if the vehicle contains any cargo.
 
 ## GUI
 Issue(s)                                                | Description
@@ -92,6 +97,13 @@ Issue(s)                                                | Description
 [#2666](https://github.com/OpenLoco/OpenLoco/pull/2666)   | The charts in the company list window can now be resized.
 [#2897](https://github.com/OpenLoco/OpenLoco/pull/2897)   | Individual vehicle components can now be repainted from the Vehicle Details tab.
 [#3104](https://github.com/OpenLoco/OpenLoco/issues/3104) | Landscape generation confirmation prompts are now modal.
+[#1682](https://github.com/OpenLoco/OpenLoco/issues/1682) | Scroll views of object selection window can now list more than 1365 objects.
+[#3193](https://github.com/OpenLoco/OpenLoco/pull/3193), [#3413](https://github.com/OpenLoco/OpenLoco/pull/3413) | Changed minimum and maximum dimensions of map window.
+[#3274](https://github.com/OpenLoco/OpenLoco/pull/3274)   | Add a button to rotate company headquarters when building them.
+[#1625](https://github.com/OpenLoco/OpenLoco/issues/1625) | The "Sound" and "Music" options have been merged into one "Audio" tab that is now always accessible.
+[#3384](https://github.com/OpenLoco/OpenLoco/pull/3384)   |  Music selection window is now resizable, sortable, and displays the time period associated with each track.
+[#3405](https://github.com/OpenLoco/OpenLoco/pull/3405)   | The object selection window is now resizeable, making room for longer object names.
+[#3531](https://github.com/OpenLoco/OpenLoco/pull/3531)   |  The vehicle list window can now be resized more flexibly, allowing more vehicles to be listed.
 
 ## Keyboard shortcuts
 Issue(s)                                                | Description
@@ -115,6 +127,8 @@ Issue(s)                                                | Description
 [#1600](https://github.com/OpenLoco/OpenLoco/issues/1600) | Allow running OpenLoco through Wine on Apple Silicon Macs
 [#1668](https://github.com/OpenLoco/OpenLoco/issues/1668) | Crash when setting preferred currency to an object that no longer exists. (original bug)
 [#1687](https://github.com/OpenLoco/OpenLoco/issues/1687) | Objects can be placed in sub folders in new custom object folder.
+[#3288](https://github.com/OpenLoco/OpenLoco/pull/3288), [#3523](https://github.com/OpenLoco/OpenLoco/pull/3523) | Native, independent 64-bit architecture builds for Windows, Linux, and macOS.
+[#3413](https://github.com/OpenLoco/OpenLoco/pull/3413)   | Allow windows to be wider than vanilla limits.
 
 ## Landscape creation
 Issue(s)                                                  | Description
@@ -128,9 +142,11 @@ Issue(s)                                                  | Description
 [#366](https://github.com/OpenLoco/OpenLoco/issues/366)   | Fix people and mail cargo incorrectly delivered to far away stations.
 [#3013](https://github.com/OpenLoco/OpenLoco/pull/3013)   | Fix issue causing AI to potentially miscalculate town cargo types.
 [#3096](https://github.com/OpenLoco/OpenLoco/pull/3096)   | Fix buildings being removed over time in the scenario editor.
+[#2741](https://github.com/OpenLoco/OpenLoco/issues/2741) | Fix tree, fence, and wall ghosts being left behind when using Terraform keyboard shortcuts.
+[#3032](https://github.com/OpenLoco/OpenLoco/issues/3032) | Toggling "Play Music" from the top toolbar does not refresh the status in the options window.
 
 ## Assets
 Pull(s)                                                   | Description
 --------                                                  | -----------
-[#2697](https://github.com/OpenLoco/OpenLoco/pull/2697), [#2859](https://github.com/OpenLoco/OpenLoco/pull/2859), [#3047](https://github.com/OpenLoco/OpenLoco/pull/3047) | Add OpenGraphics custom assets.
+[#2697](https://github.com/OpenLoco/OpenLoco/pull/2697), [#2859](https://github.com/OpenLoco/OpenLoco/pull/2859), [#3047](https://github.com/OpenLoco/OpenLoco/pull/3047) [#3284](https://github.com/OpenLoco/OpenLoco/pull/3284) | Add OpenGraphics custom assets.
 [#2816](https://github.com/OpenLoco/OpenLoco/pull/2816)   | Add Swedish localisation.
