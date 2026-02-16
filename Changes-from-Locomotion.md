@@ -26,7 +26,7 @@ Issue(s)                                                | Description
 |                                                       | Towns can now always be renamed (As seen in OpenTTD).
 [#122](https://github.com/OpenLoco/OpenLoco/issues/122) | Allow vehicles to be cloned from the vehicle window.
 [#126](https://github.com/OpenLoco/OpenLoco/issues/126), [#358](https://github.com/OpenLoco/OpenLoco/issues/358) | Station size limitations ("Station too spread out!") can now be disabled (though still max 80 tiles per station).
-[#523](https://github.com/OpenLoco/OpenLoco/issues/127) | Enable use of the mountain tool outside of the scenario editor.
+[#127](https://github.com/OpenLoco/OpenLoco/issues/127) | Enable use of the mountain tool outside of the scenario editor.
 [#163](https://github.com/OpenLoco/OpenLoco/pull/163)   | Remove terraforming limits outside of scenario editor.
 [#163](https://github.com/OpenLoco/OpenLoco/pull/163)   | Enable placing forests outside of scenario editor.
 [#163](https://github.com/OpenLoco/OpenLoco/pull/163), [#3473](https://github.com/OpenLoco/OpenLoco/issues/3473) | Enable placing/removing walls and fences outside of scenario editor.
@@ -47,6 +47,7 @@ Issue(s)                                                | Description
 [#3073](https://github.com/OpenLoco/OpenLoco/pull/3073)   | Track/road/station construction can now be done by dragging the construction marker.
 [#3080](https://github.com/OpenLoco/OpenLoco/issues/3080) | The station window can now list vehicles stopping at the station by vehicle type.
 [#3087](https://github.com/OpenLoco/OpenLoco/pull/3087)   | Allow replacing existing station elements directly in the station construction tool.
+[#3052](https://github.com/OpenLoco/OpenLoco/pull/3052), [#3268](https://github.com/OpenLoco/OpenLoco/issues/3268) | Added refunds for bridges when removing elevated roads and tram tracks owned by your company.
 [#3323](https://github.com/OpenLoco/OpenLoco/pull/3323)   | Refitting a vehicle or removing components from it now asks for confirmation if the vehicle contains any cargo.
 
 ## GUI
