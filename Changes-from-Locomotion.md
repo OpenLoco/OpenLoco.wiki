@@ -122,7 +122,7 @@ Issue(s)                                                | Description
 Issue(s)                                                | Description
 --------                                                | -----------
 [#12](https://github.com/OpenLoco/OpenLoco/issues/12), [#14](https://github.com/OpenLoco/OpenLoco/issues/14), [#50](https://github.com/OpenLoco/OpenLoco/issues/50) | Support for Linux and macOS.
-[#20](https://github.com/OpenLoco/OpenLoco/issues/20)   | Support graphics data files from Stream distribution.
+[#20](https://github.com/OpenLoco/OpenLoco/issues/20)   | Support graphics data files from Steam distribution.
 [#79](https://github.com/OpenLoco/OpenLoco/issues/79)   | Disable file existence and size checks.<br>Store `game.cfg`, `plugin.dat` and `scores.dat` in: <br>Linux: `~/.config/openloco`<br>macOS: `~/Library/Application Support/OpenLoco`<br>Windows: `%APPDATA%\OpenLoco`
 [#690](https://github.com/OpenLoco/OpenLoco/pull/690), [#2324](https://github.com/OpenLoco/OpenLoco/pull/2324) | Default saved game and landscapes directories are now in OpenLoco user directory.
 [#1600](https://github.com/OpenLoco/OpenLoco/issues/1600) | Allow running OpenLoco through Wine on Apple Silicon Macs
