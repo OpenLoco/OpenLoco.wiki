@@ -140,11 +140,18 @@ Issue(s)                                                  | Description
 ## Fixed bugs from the original game
 Issue(s)                                                  | Description
 --------                                                  | -----------
-[#366](https://github.com/OpenLoco/OpenLoco/issues/366)   | Fix people and mail cargo incorrectly delivered to far away stations.
+[#56](https://github.com/OpenLoco/OpenLoco/issues/56)     | Yellow build direction arrows & construction marker ghosts are left behind when closing windows with a shortcut.
+[#130](https://github.com/OpenLoco/OpenLoco/issues/130)   | Changing cargo between vehicles messes up delivery time calculation.
+[#366](https://github.com/OpenLoco/OpenLoco/issues/366)   | People and mail cargo incorrectly delivered to far away stations.
+[#1668](https://github.com/OpenLoco/OpenLoco/issues/1668) | Crash when setting preferred currency to an object that no longer exists.
+[#2007](https://github.com/OpenLoco/OpenLoco/issues/2007) | Fix perpetual motion wagons.
+[#2741](https://github.com/OpenLoco/OpenLoco/issues/2741) | Tree, fence, and wall ghosts can be left behind when using Terraform keyboard shortcuts.
+[#2956](https://github.com/OpenLoco/OpenLoco/issues/2956) | Roads drawn over cliffs can have a visible gap.
 [#3013](https://github.com/OpenLoco/OpenLoco/pull/3013)   | Fix issue causing AI to potentially miscalculate town cargo types.
-[#3096](https://github.com/OpenLoco/OpenLoco/pull/3096)   | Fix buildings being removed over time in the scenario editor.
-[#2741](https://github.com/OpenLoco/OpenLoco/issues/2741) | Fix tree, fence, and wall ghosts being left behind when using Terraform keyboard shortcuts.
 [#3032](https://github.com/OpenLoco/OpenLoco/issues/3032) | Toggling "Play Music" from the top toolbar does not refresh the status in the options window.
+[#3096](https://github.com/OpenLoco/OpenLoco/pull/3096)   | Buildings are removed over time in the scenario editor.
+[#3858](https://github.com/OpenLoco/OpenLoco/pull/3858)   | Save file details overflowing the browse prompt window at minimum height.
+[#3888](https://github.com/OpenLoco/OpenLoco/pull/3888)   | Bridges can be drawn over tall buildings, industries and stations.
 
 ## Assets
 Pull(s)                                                   | Description
