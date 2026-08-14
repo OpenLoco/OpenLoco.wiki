@@ -3,21 +3,24 @@ Currently, OpenLoco development is focused on reimplementing the entire game in 
 Please note that, while increasing the in-game limitations is high on our wishlist, we are not yet at a stage in the implementation for us to do so.
 
 ## Cheats
-Issue(s)                                                | Description
+Unless otherwise specified, these cheats can be accessed via the cheat/debugging menu which can enabled from the game options window.
+
+Pull Request                                                | Description
 --------                                                | -----------
-|                                                       | Vehicle breakdowns can now be disabled (As seen in OpenTTD).
+|                                                       | Disable vehicle breakdowns by toggling a checkbox in the game options.
 [#125](https://github.com/OpenLoco/OpenLoco/issues/125) | Allow construction while paused using a new optional cheats/debugging menu.
 [#184](https://github.com/OpenLoco/OpenLoco/issues/184) | Implement cheats window with financial, company, vehicle, and town cheats.
-[#569](https://github.com/OpenLoco/OpenLoco/issues/569) | Option/cheat to disable AI companies entirely.
-[#796](https://github.com/OpenLoco/OpenLoco/issues/796) | Allow users to toggle sandbox mode in-game using the cheats menu.
-[#938](https://github.com/OpenLoco/OpenLoco/issues/938) | Allow modifying object selection in-game (cheat menu).
-[#1278](https://github.com/OpenLoco/OpenLoco/issues/1278) | Added a cheat to change the in-game date.
-[#1316](https://github.com/OpenLoco/OpenLoco/issues/1316) | Added a cheat to allow building locked vehicles.
-[#1354](https://github.com/OpenLoco/OpenLoco/issues/1354) | Added a cheat to display locked vehicles.
-[#1664](https://github.com/OpenLoco/OpenLoco/issues/1664) | Allow modifying scenario options in-game (cheat menu).
-[#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Add cheat to instantly win any scenario/challenge.
-[#2151](https://github.com/OpenLoco/OpenLoco/issues/2151) | Add a cheat to disable the loading penalty at stations when vehicle length exceeds station length.
-[#3270](https://github.com/OpenLoco/OpenLoco/pull/3270)   | Routes planned by AI companies can now be made visible via a checkbox in the rendering options tab.
+[#569](https://github.com/OpenLoco/OpenLoco/issues/569) | Disable AI companies entirely by toggling a checkbox in the game options.
+[#796](https://github.com/OpenLoco/OpenLoco/issues/796) | Enable sandbox mode in-game.
+[#938](https://github.com/OpenLoco/OpenLoco/issues/938) | Allow modifying object selection in-game.
+[#1278](https://github.com/OpenLoco/OpenLoco/issues/1278) | Change the in-game date.
+[#1316](https://github.com/OpenLoco/OpenLoco/issues/1316) | Allow building locked vehicles.
+[#1354](https://github.com/OpenLoco/OpenLoco/issues/1354) | Display locked vehicles.
+[#1664](https://github.com/OpenLoco/OpenLoco/issues/1664) | Allow modifying scenario options in-game.
+[#1745](https://github.com/OpenLoco/OpenLoco/issues/1745) | Instantly win any scenario/challenge.
+[#2151](https://github.com/OpenLoco/OpenLoco/issues/2151) | Disable the loading penalty at stations when vehicle length exceeds station length.
+[#3270](https://github.com/OpenLoco/OpenLoco/pull/3270)   | Routes planned by AI companies can now be made visible via a checkbox in the rendering options tab of the game options window.
+[#3591](https://github.com/OpenLoco/OpenLoco/pull/3591)   | Keep cargo when picking up a vehicle or modifying a vehicle's components.
 
 ## Gameplay
 Issue(s)                                                | Description
