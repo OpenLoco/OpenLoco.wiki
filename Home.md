@@ -6,12 +6,12 @@ Welcome to the OpenLoco wiki!
 
 ## Technical Information
 * [Building/compiling the game](https://github.com/OpenLoco/OpenLoco#41-building-prerequisites)
-* [Coding Style](coding-style)
-* [Coordinate Systems](coordinate-systems)
-* [Logic Checking](logic-checking)
+* [[Coding Style]]
+* [[Coordinate Systems]]
+* [[Logic Checking]]
 * [Objects](Game-Objects-(.dat-files))
-* [Optimisation](optimisation)
-* [Technical Coding Tips](technical-coding-tips)
+* [[Optimisation]]
+* [[Technical Coding Tips]]
 
 ## Contributing
 * [[Coding style]]
