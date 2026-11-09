@@ -3,7 +3,7 @@ Currently, OpenLoco development is focused on reimplementing the entire game in 
 Please note that, while increasing the in-game limitations is high on our wishlist, we are not yet at a stage in the implementation for us to do so.
 
 ## Cheats
-Unless otherwise specified, these cheats can be accessed via the cheat/debugging menu which can enabled from the game options window.
+Unless otherwise specified, these cheats can be accessed via the cheat/debugging menu which can enabled from the game options window (`Options - Miscellaneous: Enable cheats/debugging toolbar menu`).
 
 Pull Request                                                | Description
 --------                                                | -----------
