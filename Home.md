@@ -5,7 +5,6 @@ Welcome to the OpenLoco wiki!
 * [OpenLoco Discord](https://discord.gg/vEuNRHD)
 
 ## Technical Information
-* [Audio](audio)
 * [Building/compiling the game](https://github.com/OpenLoco/OpenLoco#42-compiling-and-running)
 * [Coding Style](coding-style)
 * [Coordinate Systems](coordinate-systems)
