@@ -1,7 +1,3 @@
-Currently, OpenLoco development is focused on reimplementing the entire game in C++. This is a huge undertaking, most of which takes place behind the scenes. However, a few changes to gameplay have been made already. A categorised list can be found below.
-
-Please note that, while increasing the in-game limitations is high on our wishlist, we are not yet at a stage in the implementation for us to do so.
-
 ## Cheats
 Unless otherwise specified, these cheats can be accessed via the cheat/debugging menu which can enabled from the game options window (`Options - Miscellaneous: Enable cheats/debugging toolbar menu`).
 
