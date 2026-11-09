@@ -8,6 +8,7 @@
 - https://www.tt-wiki.net/wiki/Releases
 
 ## Tools
+- https://github.com/OpenLoco/ObjectEditor
 - https://www.locomotiondepot.net/amitrains/tools
 - LocoTool
   - source
