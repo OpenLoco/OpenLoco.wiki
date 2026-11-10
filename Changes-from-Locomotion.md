@@ -4,7 +4,7 @@ Unless otherwise specified, these cheats can be accessed via the cheat/debugging
 Pull Request                                                | Description
 --------                                                | -----------
 |                                                       | Disable vehicle breakdowns by toggling a checkbox in the game options.
-[#125](https://github.com/OpenLoco/OpenLoco/issues/125) | Allow construction while paused using a new optional cheats/debugging menu.
+[#125](https://github.com/OpenLoco/OpenLoco/issues/125) | Allow construction while paused.
 [#184](https://github.com/OpenLoco/OpenLoco/issues/184) | Implement cheats window with financial, company, vehicle, and town cheats.
 [#569](https://github.com/OpenLoco/OpenLoco/issues/569) | Disable AI companies entirely by toggling a checkbox in the game options.
 [#796](https://github.com/OpenLoco/OpenLoco/issues/796) | Enable sandbox mode in-game.
