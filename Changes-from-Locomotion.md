@@ -149,6 +149,7 @@ Issue(s)                                                  | Description
 [#3013](https://github.com/OpenLoco/OpenLoco/pull/3013)   | Fix issue causing AI to potentially miscalculate town cargo types.
 [#3032](https://github.com/OpenLoco/OpenLoco/issues/3032) | Toggling "Play Music" from the top toolbar does not refresh the status in the options window.
 [#3096](https://github.com/OpenLoco/OpenLoco/pull/3096)   | Buildings are removed over time in the scenario editor.
+[#3155](https://github.com/OpenLoco/OpenLoco/pull/3849)   | Last land object variation sprites are never used.
 [#3858](https://github.com/OpenLoco/OpenLoco/pull/3858)   | Save file details overflowing the browse prompt window at minimum height.
 [#3888](https://github.com/OpenLoco/OpenLoco/pull/3888)   | Bridges can be drawn over tall buildings, industries and stations.
 
