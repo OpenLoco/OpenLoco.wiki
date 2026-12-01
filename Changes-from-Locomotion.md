@@ -154,7 +154,17 @@ Issue(s)                                                  | Description
 [#3888](https://github.com/OpenLoco/OpenLoco/pull/3888)   | Bridges can be drawn over tall buildings, industries and stations.
 
 ## Assets
-Pull(s)                                                   | Description
+Pull(s)/Commit(s)                                         | Description
 --------                                                  | -----------
 [Various](https://github.com/OpenLoco/OpenGraphics)       | OpenGraphics custom assets.
+[#1](https://github.com/OpenLoco/OpenLoco/pull/1)         | Add Dutch localisation.
+[#26](https://github.com/OpenLoco/OpenLoco/pull/26)       | Add Korean localisation.
+[#29](https://github.com/OpenLoco/OpenLoco/pull/29)       | Add Brazilian Portuguese localisation.
+[#214](https://github.com/OpenLoco/OpenLoco/pull/214)     | Add Polish localisation.
+[#333](https://github.com/OpenLoco/OpenLoco/pull/333)     | Add Slovak localisation.
+[#979](https://github.com/OpenLoco/OpenLoco/pull/979)     | Add Simplified Chinese localisation.
 [#2816](https://github.com/OpenLoco/OpenLoco/pull/2816)   | Add Swedish localisation.
+[fb0067b](https://github.com/OpenLoco/OpenLoco/commit/fb0067b) | Add Czech localisation.
+[#3515](https://github.com/OpenLoco/OpenLoco/pull/3515)   | Add Turkish localisation.
+[#3891](https://github.com/OpenLoco/OpenLoco/pull/3891)   | Add Catalan localisation.
+[#4007](https://github.com/OpenLoco/OpenLoco/pull/4007)   | Add Azerbaijani localisation.
