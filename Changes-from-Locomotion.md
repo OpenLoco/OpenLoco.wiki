@@ -156,5 +156,5 @@ Issue(s)                                                  | Description
 ## Assets
 Pull(s)                                                   | Description
 --------                                                  | -----------
-[#2697](https://github.com/OpenLoco/OpenLoco/pull/2697), [#2859](https://github.com/OpenLoco/OpenLoco/pull/2859), [#3047](https://github.com/OpenLoco/OpenLoco/pull/3047) [#3284](https://github.com/OpenLoco/OpenLoco/pull/3284) | Add OpenGraphics custom assets.
+[Various](https://github.com/OpenLoco/OpenGraphics)       | OpenGraphics custom assets.
 [#2816](https://github.com/OpenLoco/OpenLoco/pull/2816)   | Add Swedish localisation.
